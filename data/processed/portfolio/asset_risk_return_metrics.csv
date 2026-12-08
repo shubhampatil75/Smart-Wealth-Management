@@ -1,0 +1,6 @@
+Ticker,Company,Annual_Return,Annual_Volatility,Sharpe_Ratio,Sortino_Ratio,Beta_vs_Nifty,Alpha_Annual,Max_Drawdown
+HDFCBANK_NS,HDFC Bank,0.1076,0.2573,0.17,0.22,1.07,-0.0444,-0.4047
+INFY_NS,Infosys,0.1709,0.2748,0.39,0.55,0.92,0.0317,-0.3692
+RELIANCE_NS,Reliance Industries,0.1794,0.2828,0.4,0.57,1.11,0.0241,-0.4408
+TCS_NS,Tata Consultancy Services,0.0947,0.238,0.12,0.18,0.76,-0.0319,-0.3657
+NIFTY_50,NIFTY 50 Benchmark,0.1461,0.1809,0.45,0.51,1.0,0.0,-0.3844

@@ -1,0 +1,3 @@
+loan_id,loan_type,lender_label,original_principal_inr,annual_interest_rate,tenure_months,disbursement_date,first_emi_date,scheduled_end_date,monthly_emi_inr,status_as_of_2026_09,notes
+LOAN001,Home loan,Home lender,5000000,0.085,240,2025-04-10,2025-05-05,2045-04-05,43400,Active,Illustrative assumptions
+LOAN002,Two-wheeler loan,Vehicle lender,90000,0.1,24,2021-06-10,2021-07-05,2023-06-05,4160,Closed,Illustrative assumptions

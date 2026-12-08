@@ -1,0 +1,3 @@
+credit_card_id,card_name,issuer,limit_inr,billing_day,due_day,primary_account_id,synthetic
+CARD001,Everyday Rewards Card,HDFC Bank,250000,5,25,BANK001,True
+CARD002,Online & Travel Card,ICICI Bank,180000,12,2,BANK001,True

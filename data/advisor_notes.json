@@ -1,0 +1,32 @@
+{
+  "rahul": [
+    {
+      "id": 1,
+      "date": "2026-10-20",
+      "advisor": "Senior Advisor Desk (CIO)",
+      "priority": "Action Required",
+      "title": "Excess Idle Cash Reallocation Plan",
+      "note": "Rahul, you are holding ₹32.10 Lakhs in cash accounts (earning ~3.5% SBI savings rate). With your ₹8.93L emergency cushion already secured, we strongly recommend deploying ₹15.0 Lakhs into our Multi-Asset Gold & Large-Cap systematic STP over the next 6 months to curb inflation drag."
+    }
+  ],
+  "amit": [
+    {
+      "id": 1,
+      "date": "2026-10-21",
+      "advisor": "Senior Advisor Desk (CIO)",
+      "priority": "Action Required",
+      "title": "Persistent Systems Concentration Alert",
+      "note": "Amit, congratulations on Persistent Systems reaching ₹6,200 (+628% gain). However, it now represents 40.0% of your equity portfolio. We advise booking partial gains on 25 shares (utilizing the ₹1.25L LTCG tax-free window) to fortify your SBI emergency cushion from 5.2 months to 10.0 months."
+    }
+  ],
+  "rohit_deshmukh_124": [
+    {
+      "id": 1,
+      "date": "2026-10-26",
+      "advisor": "Senior Advisor Desk (CIO)",
+      "priority": "Action Required",
+      "title": "Multi-Account Ingestion & Liquidity Ring-Fencing",
+      "note": "Rohit, multi-account ledger successfully consolidated across your HDFC Salary, SBI Savings, and Credit Card statements. We strongly recommend allocating ₹35,000/month from your surplus into NIFTY Index SIPs while ring-fencing ₹1,80,000 as your dedicated 6-month liquid emergency reserve."
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+    "best_model": "Linear SVC (Balanced)",
+    "test_accuracy": 0.9338,
+    "test_f1_macro": 0.9072,
+    "test_f1_weighted": 0.9332,
+    "class_mapping": {
+        "0": "Negative",
+        "1": "Neutral",
+        "2": "Positive"
+    },
+    "leaderboard": [
+        {
+            "Model": "Linear SVC (Balanced)",
+            "CV_F1_Macro_Mean": 0.8282,
+            "CV_F1_Macro_Std": 0.0237,
+            "Test_Accuracy": 0.9338,
+            "Test_F1_Macro": 0.9072,
+            "Test_F1_Weighted": 0.9332
+        },
+        {
+            "Model": "Logistic Regression (Balanced)",
+            "CV_F1_Macro_Mean": 0.8182,
+            "CV_F1_Macro_Std": 0.0224,
+            "Test_Accuracy": 0.9161,
+            "Test_F1_Macro": 0.8813,
+            "Test_F1_Weighted": 0.9161
+        },
+        {
+            "Model": "Complement Naive Bayes",
+            "CV_F1_Macro_Mean": 0.7631,
+            "CV_F1_Macro_Std": 0.0354,
+            "Test_Accuracy": 0.8808,
+            "Test_F1_Macro": 0.836,
+            "Test_F1_Weighted": 0.8814
+        },
+        {
+            "Model": "Multinomial Naive Bayes",
+            "CV_F1_Macro_Mean": 0.6837,
+            "CV_F1_Macro_Std": 0.0246,
+            "Test_Accuracy": 0.8389,
+            "Test_F1_Macro": 0.7531,
+            "Test_F1_Weighted": 0.8314
+        },
+        {
+            "Model": "Majority Baseline",
+            "CV_F1_Macro_Mean": 0.2538,
+            "CV_F1_Macro_Std": 0.0005,
+            "Test_Accuracy": 0.6137,
+            "Test_F1_Macro": 0.2535,
+            "Test_F1_Weighted": 0.4668
+        }
+    ],
+    "confusion_matrix": [
+        [
+            54,
+            0,
+            7
+        ],
+        [
+            2,
+            272,
+            4
+        ],
+        [
+            6,
+            11,
+            97
+        ]
+    ]
+}

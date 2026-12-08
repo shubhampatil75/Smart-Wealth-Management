@@ -1,0 +1,33 @@
+# ==============================================================================
+# Smart Wealth Management & AI Financial Intelligence Platform
+# Project Dependencies (Imarticus Learning - PGA 45 CP2)
+# ==============================================================================
+
+# Web Dashboard & Interactive Visualization
+streamlit>=1.35.0
+plotly>=5.18.0
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Numerical Computing & Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+scipy>=1.10.0
+openpyxl>=3.1.2
+
+# Classical Machine Learning & Natural Language Processing
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Deep Learning (Optional / Production Neural Networks)
+# tensorflow>=2.15.0; sys_platform != 'darwin'
+
+# Financial Data & Networking
+requests>=2.31.0
+yfinance>=0.2.35
+python-dotenv>=1.0.0
+
+# Jupyter Notebook Infrastructure
+nbformat>=5.9.0
+nbconvert>=7.10.0
+ipykernel>=6.25.0

@@ -1,0 +1,5 @@
+goal_id,goal_name,target_description,target_date,priority
+GOAL001,Emergency fund,Six months of essential household expenses,2026-12-31,Very High
+GOAL002,Child education,Build long-term education corpus,2042-03-31,High
+GOAL003,Retirement,Long-term retirement portfolio,2055-12-31,High
+GOAL004,Home loan,Meet scheduled repayments,2045-04-05,Very High

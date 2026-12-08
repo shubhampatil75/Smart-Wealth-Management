@@ -1,0 +1,5 @@
+Metric,Current_Portfolio,Optimal_Portfolio
+1-Day 95% Value at Risk (VaR),1.77%,1.92%
+1-Day 95% Expected Shortfall (CVaR),2.79%,3.13%
+1-Month (21D) 95% Value at Risk,8.11%,8.79%
+1-Day 99% Tail Risk (VaR),3.37%,3.69%

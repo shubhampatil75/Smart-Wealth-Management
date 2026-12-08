@@ -1,0 +1,6 @@
+ticker,company_name,exchange,requested_start_date,requested_end_date,data_status,suggested_source,notes
+HDFCBANK,HDFC Bank Ltd,NSE,2017-01-01,2026-09-30,Not embedded: import verified daily/monthly prices,NSE historical data / other verified provider,No unverified values labeled as actual
+INFY,Infosys Ltd,NSE,2017-01-01,2026-09-30,Not embedded: import verified daily/monthly prices,NSE historical data / other verified provider,Corporate-action adjusted series preferred
+RELIANCE,Reliance Industries Ltd,NSE,2017-01-01,2026-09-30,Not embedded: import verified daily/monthly prices,NSE historical data / other verified provider,Corporate-action adjusted series preferred
+TATAMOTORS,Tata Motors Ltd,NSE,2017-01-01,2026-09-30,Not embedded: import verified daily/monthly prices,NSE historical data / other verified provider,Corporate-action adjusted series preferred
+ETERNAL,Eternal Ltd (formerly Zomato Ltd),NSE,2021-07-23,2026-09-30,Not embedded: import verified daily/monthly prices,NSE historical data / other verified provider,Listed as Zomato in 2021; do not backfill before listing

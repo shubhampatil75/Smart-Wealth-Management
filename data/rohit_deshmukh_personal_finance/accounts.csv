@@ -1,0 +1,5 @@
+account_id,account_name,account_type,institution_label,currency,account_holder
+BANK001,Rohit salary account,Savings,Synthetic Bank A,INR,Rohit Deshmukh
+BANK002,Joint household account,Joint savings,Synthetic Bank B,INR,Rohit and spouse
+BANK003,Emergency savings account,Savings,Synthetic Bank C,INR,Rohit Deshmukh
+BANK004,Investment funding account,Savings,Synthetic Bank A,INR,Rohit Deshmukh

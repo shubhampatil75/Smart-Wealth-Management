@@ -1,0 +1,5 @@
+account_id,opening_balance_inr,total_inflows_inr,total_outflows_inr,calculated_closing_balance_inr,notes
+BANK001,25000,6408633.0,2351017.0,4082616.0,Simplified flow calculation; not a bank-reconciled balance
+BANK002,10000,7946840.0,5182895.0,2773945.0,Simplified flow calculation; not a bank-reconciled balance
+BANK003,5000,138608.0,1200000.0,-1056392.0,Simplified flow calculation; not a bank-reconciled balance
+BANK004,0,781761.0,0.0,781761.0,Simplified flow calculation; not a bank-reconciled balance

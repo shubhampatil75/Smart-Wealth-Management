@@ -1,0 +1,9 @@
+investment_id,investment_name,ticker,exchange,asset_type,market_cap_or_type,sector,data_status_note,eligible_from
+INV001,HDFC Bank Ltd,HDFCBANK,NSE,Equity,Large Cap,Financials,Real company identity; personal transactions simulated,2017-01-01
+INV002,Infosys Ltd,INFY,NSE,Equity,Large Cap,Information Technology,Real company identity; personal transactions simulated,2017-01-01
+INV003,Reliance Industries Ltd,RELIANCE,NSE,Equity,Large Cap,Diversified,Real company identity; personal transactions simulated,2017-01-01
+INV004,Tata Motors Ltd,TATAMOTORS,NSE,Equity,Large/Mid Cap,Automotive,Real company identity; personal transactions simulated,2017-01-01
+INV005,Eternal Ltd (formerly Zomato Ltd),ETERNAL,NSE,Equity,Large/Mid Cap,Consumer Technology,Real company identity; personal transactions simulated,2021-07-23
+MF001,Nifty 50 Index Fund (synthetic),NIFTY50_INDEX_FUND,N/A,Mutual Fund,Index,Diversified,Synthetic holding; not tied to an actual fund,2019-01-01
+FD001,Bank fixed deposit (synthetic),BANK_FD,N/A,Fixed Deposit,Fixed Income,Cash equivalent,Simulated deposit,2019-01-01
+GLD001,Gold holding (synthetic),GOLD,N/A,Gold,Commodity,Gold,Simulated gold holding,2020-01-01

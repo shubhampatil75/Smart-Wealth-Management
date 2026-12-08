@@ -1,0 +1,10 @@
+account_id,institution,type,last4,opened_or_modelled_from,opening_balance_inr,notes
+HDFC_SAV,HDFC Bank,Savings (salary account),4821,2017-01-01,240000,"Salary, EMIs, SIP, bills, card payments"
+SBI_SAV,State Bank of India,Savings (old account),7710,2017-01-01,120000,"PPF, FD, tax refunds, own-account top-ups"
+HDFC_CC,HDFC Bank,Credit card,3302,2017-01-01,0,"Everyday card; statement 20th, due ~18 days later"
+ICICI_AMZ,ICICI Bank,Credit card (Amazon Pay),9156,2019-02-01,0,Online shopping; statement 12th
+CASH,-,Cash in hand,-,2017-01-01,3000,Filled by ATM withdrawals
+ZERODHA,Zerodha Broking,Demat + trading,-,2017-01-01,0,Stock trades (see portfolio_trades.csv)
+UTI_NIFTY50,UTI Mutual Fund,Index fund SIP (folio),-,2018-08-01,0,Units tracked in mutual_fund_ledger.csv
+SBI_PPF,State Bank of India,PPF,-,2017-01-01,120000,Opening balance assumed; yearly deposits in March
+EPF,EPFO,Provident fund,-,2017-01-01,180000,Opening balance assumed; salary-linked

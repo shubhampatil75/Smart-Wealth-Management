@@ -1,0 +1,6 @@
+Model,CV_F1_Macro_Mean,CV_F1_Macro_Std,Test_Accuracy,Test_F1_Macro,Test_F1_Weighted
+Linear SVC (Balanced),0.8282,0.0237,0.9338,0.9072,0.9332
+Logistic Regression (Balanced),0.8182,0.0224,0.9161,0.8813,0.9161
+Complement Naive Bayes,0.7631,0.0354,0.8808,0.836,0.8814
+Multinomial Naive Bayes,0.6837,0.0246,0.8389,0.7531,0.8314
+Majority Baseline,0.2538,0.0005,0.6137,0.2535,0.4668

@@ -1,0 +1,11 @@
+investment_id,holding_name,asset_class,market_cap_category,risk_band,benchmark_note,synthetic
+INV001,Nifty Large-Cap Index Fund,Equity mutual fund (synthetic holding),Large Cap,LOW-MEDIUM,Synthetic holding; not a real fund or investment recommendation,True
+INV002,Diversified Large-Cap Equity Fund,Equity mutual fund (synthetic holding),Large Cap,MEDIUM,Synthetic holding; not a real fund or investment recommendation,True
+INV003,Mid-Cap Equity Fund,Equity mutual fund (synthetic holding),Mid Cap,MEDIUM-HIGH,Synthetic holding; not a real fund or investment recommendation,True
+INV004,Small-Cap Equity Fund A,Equity mutual fund (synthetic holding),Small Cap,HIGH,Synthetic holding; not a real fund or investment recommendation,True
+INV005,Small-Cap Equity Fund B,Equity mutual fund (synthetic holding),Small Cap,HIGH,Synthetic holding; not a real fund or investment recommendation,True
+INV006,Reliance Industries Ltd,Direct equity (listed Indian company; synthetic holding),Large Cap,MEDIUM,"Actual listed company identity/ticker; all Rahul-specific purchases, prices, units and returns are fictional. Ticker: RELIANCE.",True
+INV007,HDFC Bank Ltd,Direct equity (listed Indian company; synthetic holding),Large Cap,MEDIUM,"Actual listed company identity/ticker; all Rahul-specific purchases, prices, units and returns are fictional. Ticker: HDFCBANK.",True
+INV008,Infosys Ltd,Direct equity (listed Indian company; synthetic holding),Large Cap,MEDIUM,"Actual listed company identity/ticker; all Rahul-specific purchases, prices, units and returns are fictional. Ticker: INFY.",True
+INV009,Tata Motors Ltd,Direct equity (listed Indian company; synthetic holding),Large/Mid Cap,HIGH,"Actual listed company identity/ticker; all Rahul-specific purchases, prices, units and returns are fictional. Ticker: TATAMOTORS.",True
+INV010,Eternal Ltd (formerly Zomato Ltd),Direct equity (listed Indian company; synthetic holding),Large/Mid Cap,HIGH,"Actual listed company identity/ticker; all Rahul-specific purchases, prices, units and returns are fictional. Ticker: ETERNAL.",True

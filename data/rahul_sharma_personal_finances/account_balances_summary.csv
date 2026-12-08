@@ -1,0 +1,7 @@
+account_id,opening_balance_inr,closing_balance_inr,ledger_rows,reconciliation_method,synthetic
+BANK001,180000.0,94760.18,14871,Opening balance + signed ledger transactions; card liability handled separately,True
+BANK002,75000.0,893072.93,135,Opening balance + signed ledger transactions; card liability handled separately,True
+BANK003,25000.0,2222700.0,117,Opening balance + signed ledger transactions; card liability handled separately,True
+BANK004,2500000.0,0.0,1,Opening balance + signed ledger transactions; card liability handled separately,True
+CARD001,0.0,28305.0,6995,Opening balance + signed ledger transactions; card liability handled separately,True
+CARD002,0.0,14945.0,8615,Opening balance + signed ledger transactions; card liability handled separately,True

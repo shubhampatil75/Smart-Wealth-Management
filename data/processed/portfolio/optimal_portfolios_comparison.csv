@@ -1,0 +1,5 @@
+Portfolio,Return_Ann,Volatility_Ann,Sharpe_Ratio,HDFCBANK_NS,INFY_NS,RELIANCE_NS,TCS_NS
+Max Sharpe (Optimal Tangency),0.1753,0.229,0.48,0.0,0.4823,0.5177,0.0
+Minimum Volatility,0.1194,0.1936,0.28,0.3392,0.0692,0.1771,0.4144
+Equal Weight (1/N),0.1382,0.1978,0.37,0.25,0.25,0.25,0.25
+Current Baseline Allocation,0.1344,0.1964,0.35,0.25,0.2,0.25,0.3

@@ -1,0 +1,5 @@
+account_id,account_name,bank_name,account_type,opening_balance_2017_01_01,currency,synthetic
+BANK001,Primary Salary & Household Account,HDFC Bank,Savings,180000,INR,True
+BANK002,Emergency Savings Account,SBI,Savings,75000,INR,True
+BANK003,Investment Funding Account,ICICI Bank,Savings,25000,INR,True
+BANK004,Accumulated Savings / Term Deposit,SBI,Term deposit / savings reserve,2500000,INR,True

@@ -1,0 +1,41 @@
+{
+    "risk_free_rate": 0.065,
+    "current_portfolio": {
+        "annual_return": 0.1344,
+        "annual_volatility": 0.1964,
+        "sharpe_ratio": 0.35,
+        "VaR_95_1D_Pct": 1.77,
+        "CVaR_95_1D_Pct": 2.79,
+        "VaR_95_1M_Pct": 8.11,
+        "CVaR_95_1M_Pct": 12.77,
+        "VaR_99_1D_Pct": 3.37,
+        "CVaR_99_1D_Pct": 5.24,
+        "VaR_99_1M_Pct": 15.45,
+        "CVaR_99_1M_Pct": 24.0
+    },
+    "optimal_portfolio": {
+        "annual_return": 0.1753,
+        "annual_volatility": 0.229,
+        "sharpe_ratio": 0.48,
+        "VaR_95_1D_Pct": 1.92,
+        "CVaR_95_1D_Pct": 3.13,
+        "VaR_95_1M_Pct": 8.79,
+        "CVaR_95_1M_Pct": 14.35,
+        "VaR_99_1D_Pct": 3.69,
+        "CVaR_99_1D_Pct": 5.66,
+        "VaR_99_1M_Pct": 16.91,
+        "CVaR_99_1M_Pct": 25.93
+    },
+    "optimal_weights": {
+        "HDFCBANK_NS": 1.9097752649240066e-16,
+        "INFY_NS": 0.48229364430092386,
+        "RELIANCE_NS": 0.5177063556990759,
+        "TCS_NS": 5.095750210681871e-18
+    },
+    "min_vol_weights": {
+        "HDFCBANK_NS": 0.3391788638411744,
+        "INFY_NS": 0.06924456962617602,
+        "RELIANCE_NS": 0.1771360796719709,
+        "TCS_NS": 0.41444048686067864
+    }
+}

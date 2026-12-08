@@ -1,0 +1,23 @@
+Category,Budget,Total_Spend,Tx_Count,Monthly_Avg_Spend,Monthly_Variance,Variance_Pct,Status,Macro_Category
+Stamp duty & registration,0,850000.0,36,7264.96,7264.96,0.0,Over Budget,🏠 Housing & Living Space
+Expense - Dining & food delivery,4000,503317.0,2088,4301.85,301.85,7.55,Over Budget,🎉 Lifestyle & Leisure
+Expense - Groceries,10000,1200532.0,2013,10260.96,260.96,2.61,Over Budget,🛒 Food & Daily Essentials
+Home furnishing,2000,260000.0,35,2222.22,222.22,11.11,Over Budget,🏠 Housing & Living Space
+Expense - Festival & gifts,2000,255544.0,359,2184.14,184.14,9.21,Over Budget,🎉 Lifestyle & Leisure
+Family support,6000,715182.0,2059,6112.67,112.67,1.88,Over Budget,"👨‍👩‍👧 Family, Health & Buffer"
+Education & skills,2000,246504.0,2024,2106.87,106.87,5.34,Over Budget,"👨‍👩‍👧 Family, Health & Buffer"
+Expense - Shopping,4500,537981.0,2041,4598.13,98.13,2.18,Over Budget,🎉 Lifestyle & Leisure
+Expense - Fuel,3400,406232.0,2039,3472.07,72.07,2.12,Over Budget,🚗 Commute & Mobility
+Utilities,3800,451954.0,1986,3862.85,62.85,1.65,Over Budget,🛒 Food & Daily Essentials
+Expense - Personal care,1300,154699.0,2016,1322.21,22.21,1.71,Over Budget,🛒 Food & Daily Essentials
+Expense - Entertainment,2000,236088.0,1994,2017.85,17.85,0.89,Over Budget,🎉 Lifestyle & Leisure
+Expense - Mobile & subscriptions,1500,177133.0,2028,1513.96,13.96,0.93,Over Budget,🛒 Food & Daily Essentials
+Transport,1900,223500.0,2128,1910.26,10.26,0.54,Over Budget,🚗 Commute & Mobility
+Rent,15000,1754065.0,1787,14992.01,-7.99,-0.05,On Track,🏠 Housing & Living Space
+Insurance,1200,139156.0,339,1189.37,-10.63,-0.89,Under Budget,"👨‍👩‍👧 Family, Health & Buffer"
+Bank charges,100,10350.82,679,88.47,-11.53,-11.53,Under Budget,🎉 Lifestyle & Leisure
+Home maintenance,800,90650.0,307,774.79,-25.21,-3.15,Under Budget,🏠 Housing & Living Space
+Healthcare,2200,253681.0,2043,2168.21,-31.79,-1.44,Under Budget,"👨‍👩‍👧 Family, Health & Buffer"
+Family travel,1600,183000.0,75,1564.1,-35.9,-2.24,Under Budget,🎉 Lifestyle & Leisure
+Family medical & wellness,1200,135034.0,753,1154.14,-45.86,-3.82,Under Budget,"👨‍👩‍👧 Family, Health & Buffer"
+Expense - Child expenses,3000,341583.0,799,2919.51,-80.49,-2.68,Under Budget,"👨‍👩‍👧 Family, Health & Buffer"

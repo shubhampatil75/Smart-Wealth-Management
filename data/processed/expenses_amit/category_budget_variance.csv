@@ -1,0 +1,46 @@
+Category,Total_Spend,Tx_Count,Budget,Monthly_Avg_Spend,Monthly_Variance,Variance_Pct,Status,Macro_Category
+Groceries,1416059.2,1953,11000,12103.07,1103.07,10.03,Over Budget,🛒 Food & Daily Essentials
+Shopping,689480.37,346,5000,5892.99,892.99,17.86,Over Budget,🎉 Lifestyle & Leisure
+Electronics & Software,504193.62,71,3500,4309.35,809.35,23.12,Over Budget,🎉 Lifestyle & Leisure
+Home Services,611390.73,219,4500,5225.56,725.56,16.12,Over Budget,🏠 Housing & Living Space
+Family Support,1119000.0,117,9000,9564.1,564.1,6.27,Over Budget,"👨‍👩‍👧 Family, Health & Buffer"
+Home Improvement,300000.0,3,2000,2564.1,564.1,28.2,Over Budget,🏠 Housing & Living Space
+Restaurants,590161.8,663,4500,5044.12,544.12,12.09,Over Budget,🎉 Lifestyle & Leisure
+Clothing,262447.65,114,2000,2243.14,243.14,12.16,Over Budget,🎉 Lifestyle & Leisure
+Health Insurance,376700.0,19,3000,3219.66,219.66,7.32,Over Budget,"👨‍👩‍👧 Family, Health & Buffer"
+Life Insurance,278000.0,20,2200,2376.07,176.07,8.0,Over Budget,"👨‍👩‍👧 Family, Health & Buffer"
+Doctor,312961.72,108,2500,2674.89,174.89,7.0,Over Budget,"👨‍👩‍👧 Family, Health & Buffer"
+Spa & Massage,137239.98,107,1000,1172.99,172.99,17.3,Over Budget,🎉 Lifestyle & Leisure
+Pharmacy,204780.66,265,1600,1750.26,150.26,9.39,Over Budget,"👨‍👩‍👧 Family, Health & Buffer"
+Fees & Charges,74267.82,37,500,634.77,134.77,26.95,Over Budget,🎉 Lifestyle & Leisure
+Internet,130479.53,117,1000,1115.21,115.21,11.52,Over Budget,🛒 Food & Daily Essentials
+Utilities,223512.71,193,1800,1910.37,110.37,6.13,Over Budget,🛒 Food & Daily Essentials
+Auto & Transport,269104.26,756,2200,2300.04,100.04,4.55,Over Budget,🚗 Commute & Mobility
+Alcohol & Bars,150161.95,58,1200,1283.44,83.44,6.95,Over Budget,🎉 Lifestyle & Leisure
+Hotel,183682.24,12,1500,1569.93,69.93,4.66,Over Budget,🎉 Lifestyle & Leisure
+Tuition,264200.0,10,2200,2258.12,58.12,2.64,Over Budget,"👨‍👩‍👧 Family, Health & Buffer"
+Charity,52915.0,100,400,452.26,52.26,13.06,Over Budget,🎉 Lifestyle & Leisure
+Gift,122819.98999999999,32,1000,1049.74,49.74,4.97,Over Budget,🎉 Lifestyle & Leisure
+Gym,109005.21,13,900,931.67,31.67,3.52,Over Budget,🎉 Lifestyle & Leisure
+Furnishings,38500.0,1,300,329.06,29.06,9.69,Over Budget,🏠 Housing & Living Space
+Late Fee,2400.0,3,0,20.51,20.51,0.0,Over Budget,🎉 Lifestyle & Leisure
+Taxes,94482.0,4,800,807.54,7.54,0.94,On Track,"👨‍👩‍👧 Family, Health & Buffer"
+Movies & DVDs,94134.2,87,800,804.57,4.57,0.57,On Track,🎉 Lifestyle & Leisure
+Finance Charge,373.45,3,0,3.19,3.19,0.0,On Track,🎉 Lifestyle & Leisure
+Television,82211.31,122,700,702.66,2.66,0.38,On Track,🛒 Food & Daily Essentials
+Music,11877.11,91,100,101.51,1.51,1.51,On Track,🎉 Lifestyle & Leisure
+Mobile Phone,52812.48,85,450,451.39,1.39,0.31,On Track,🛒 Food & Daily Essentials
+Education,11728.98,18,100,100.25,0.25,0.25,On Track,"👨‍👩‍👧 Family, Health & Buffer"
+Coffee Shops,34850.71,87,300,297.87,-2.13,-0.71,On Track,🎉 Lifestyle & Leisure
+Rental Car & Taxi,51586.48,43,450,440.91,-9.09,-2.02,On Track,🚗 Commute & Mobility
+Dentist,4500.0,1,50,38.46,-11.54,-23.08,Under Budget,"👨‍👩‍👧 Family, Health & Buffer"
+Hair,27708.0,111,250,236.82,-13.18,-5.27,Under Budget,🎉 Lifestyle & Leisure
+Home Insurance,15600.0,3,150,133.33,-16.67,-11.11,Under Budget,🏠 Housing & Living Space
+Fast Food,44833.96,124,400,383.2,-16.8,-4.2,Under Budget,🎉 Lifestyle & Leisure
+Kids Activities,27001.24,15,250,230.78,-19.22,-7.69,Under Budget,"👨‍👩‍👧 Family, Health & Buffer"
+Eyecare,14500.0,2,150,123.93,-26.07,-17.38,Under Budget,"👨‍👩‍👧 Family, Health & Buffer"
+Gas & Fuel,89254.19,174,800,762.86,-37.14,-4.64,Under Budget,🚗 Commute & Mobility
+Auto Insurance,13010.0,5,150,111.2,-38.8,-25.87,Under Budget,🚗 Commute & Mobility
+Baby Supplies,165876.41,101,1500,1417.75,-82.25,-5.48,Under Budget,"👨‍👩‍👧 Family, Health & Buffer"
+Travel,273117.96,25,2500,2334.34,-165.66,-6.63,Under Budget,🎉 Lifestyle & Leisure
+Mortgage & Rent,1488000.0,86,16000,12717.95,-3282.05,-20.51,Under Budget,🏠 Housing & Living Space

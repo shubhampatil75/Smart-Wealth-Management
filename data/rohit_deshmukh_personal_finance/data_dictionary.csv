@@ -1,0 +1,16 @@
+file_name,description
+transactions.csv,Synthetic transaction ledger; transfers and card settlements should not be double-counted.
+accounts.csv,Synthetic bank account reference.
+credit_cards.csv,Synthetic card metadata.
+loans.csv,Illustrative loan terms.
+loan_schedule.csv,Illustrative amortization schedule.
+income_history.csv,Synthetic monthly salaries for Rohit and spouse.
+investments_master.csv,Real company names/tickers plus synthetic investment products.
+investments.csv,"Simulated personal trades; trade dates, quantities and prices are not actual history."
+portfolio_valuations.csv,"Scenario-generated valuations, not actual historical portfolio returns."
+real_stock_history.csv,Honest source-ready template for verified market data; actual price series not embedded.
+monthly_summary.csv,"Monthly salary, expenses and portfolio-funding transfers."
+account_balances_summary.csv,Simplified cash-flow summary; not bank-reconciled.
+financial_goals.csv,Illustrative family finance goals.
+README.md,"Scenario, assumptions, caveats and file guide."
+quality_checks.json,Basic validation summary.

@@ -1,0 +1,82 @@
+Ticker,Company,Sector,Cap_Tier,Annual_Return,Annual_Volatility,Sharpe_Ratio,Sortino_Ratio,Beta_vs_Nifty,Alpha_Annual,Max_Drawdown,History_Days
+BSE_NS,BSE Limited,Stock Exchange & Capital Markets,Small-Cap,0.8437,0.4938,1.58,2.88,1.0,0.6848,-0.5162,1415
+PERSISTENT_NS,Persistent Systems,IT & Digital Cloud,Mid-Cap,0.5814,0.3619,1.43,2.28,0.81,0.4401,-0.3565,1415
+DIXON_NS,Dixon Technologies,Electronics Manufacturing Services,Mid-Cap,0.6239,0.3966,1.41,2.13,0.94,0.4709,-0.411,1415
+MAZDOCK_NS,Mazagon Dock,Defence & Shipbuilding,Small-Cap,0.781,0.5158,1.39,2.51,1.28,0.5741,-0.3509,1228
+MAXHEALTH_NS,Max Healthcare,Healthcare & Hospitals,Mid-Cap,0.5397,0.3751,1.27,2.22,0.64,0.4012,-0.2722,1262
+KAYNES_NS,Kaynes Technology,Electronics & IoT Manufacturing,Small-Cap,0.6792,0.4897,1.25,1.85,1.29,0.5371,-0.538,730
+CDSL_NS,CDSL India,FinTech & Depository,Small-Cap,0.5544,0.4004,1.22,2.15,0.95,0.4002,-0.4443,1415
+BEL_NS,Bharat Electronics,Defense Electronics & Radar,Mid-Cap,0.4922,0.3678,1.16,1.6,1.06,0.3277,-0.4151,1415
+HAL_NS,Hindustan Aeronautics,Defense & Aerospace,Mid-Cap,0.491,0.3778,1.13,1.76,0.77,0.354,-0.5024,1415
+POLYCAB_NS,Polycab India,Electricals & Cables,Mid-Cap,0.4603,0.3557,1.11,1.39,0.94,0.3068,-0.4955,1415
+SUZLON_NS,Suzlon Energy,Renewable Wind Energy,Small-Cap,0.6876,0.5647,1.1,2.18,0.7,0.5569,-0.5578,1415
+CUMMINSIND_NS,Cummins India,Industrial Power & Machinery,Mid-Cap,0.4146,0.3228,1.08,1.6,0.75,0.279,-0.4696,1415
+KPITTECH_NS,KPIT Technologies,Auto Software & EV Tech,Small-Cap,0.5523,0.4551,1.07,1.71,0.86,0.4068,-0.6705,1415
+ANGELONE_NS,Angel One,FinTech & Broking,Small-Cap,0.6191,0.5269,1.05,1.83,1.27,0.4049,-0.424,1233
+ADANIENT_NS,Adani Enterprises,Conglomerate & Incubator,Large-Cap,0.5786,0.4971,1.03,1.3,1.36,0.3862,-0.6484,1415
+IRFC_NS,Indian Railway Finance Corp,Railway Infrastructure Finance,Small-Cap,0.4762,0.4145,0.99,1.66,0.96,0.3225,-0.4232,1156
+MM_NS,Mahindra & Mahindra,Automotive & Tractors,Large-Cap,0.3832,0.3272,0.97,1.42,1.09,0.2158,-0.5171,1415
+RVNL_NS,Rail Vikas Nigam,Railway Engineering & EPC,Small-Cap,0.5644,0.5159,0.97,1.61,1.09,0.3972,-0.6075,1415
+INDIANB_NS,Indian Bank,Mid-Cap PSU Banking,Mid-Cap,0.4757,0.4291,0.96,1.5,1.11,0.3069,-0.57,1415
+TRENT_NS,Trent Ltd (Zudio/Westside),Retail & Apparel,Mid-Cap,0.4307,0.3874,0.94,1.37,1.12,0.2608,-0.5526,1415
+TATACOMM_NS,Tata Communications,Digital Infrastructure,Mid-Cap,0.4046,0.3647,0.93,1.52,0.7,0.2736,-0.5041,1415
+HUDCO_NS,HUDCO,Housing & Urban Infrastructure,Small-Cap,0.4955,0.469,0.92,1.48,1.15,0.3227,-0.5506,1415
+GRASIM_NS,Grasim Industries,Materials & Chemicals,Large-Cap,0.3088,0.2849,0.86,1.15,1.08,0.1428,-0.488,1415
+APOLLOHOSP_NS,Apollo Hospitals,Healthcare & Diagnostics,Large-Cap,0.337,0.3179,0.86,1.27,0.77,0.1997,-0.3971,1415
+EICHERMOT_NS,Eicher Motors,Automotive (Royal Enfield),Large-Cap,0.3178,0.2942,0.86,1.27,0.92,0.1667,-0.3582,1415
+TATAPOWER_NS,Tata Power,Power & Renewable Energy,Mid-Cap,0.3753,0.3642,0.85,1.18,1.1,0.2073,-0.5318,1415
+TANLA_NS,Tanla Platforms,Cloud Communications & CPaaS,Small-Cap,0.4933,0.5078,0.84,1.41,0.75,0.3577,-0.7291,1415
+TATACONSUM_NS,Tata Consumer Products,FMCG Foods & Beverages,Large-Cap,0.2981,0.2797,0.83,1.2,0.88,0.1506,-0.4077,1415
+BHARTIARTL_NS,Bharti Airtel,Telecommunications,Large-Cap,0.2847,0.2694,0.82,1.19,0.82,0.1429,-0.3558,1415
+TITAN_NS,Titan Company,Consumer Jewellery & Watches,Large-Cap,0.2879,0.2705,0.82,1.22,0.85,0.1431,-0.3691,1415
+COFORGE_NS,Coforge,IT Services & AI Engineering,Mid-Cap,0.4087,0.4318,0.8,1.12,1.19,0.2317,-0.5545,1415
+NTPC_NS,NTPC Limited,Power Generation,Large-Cap,0.2845,0.2823,0.78,1.12,0.85,0.1401,-0.3748,1415
+SUNPHARMA_NS,Sun Pharma,Pharmaceuticals,Large-Cap,0.25,0.2392,0.77,1.15,0.61,0.1276,-0.2595,1415
+HCLTECH_NS,HCL Technologies,Information Technology,Large-Cap,0.2665,0.2696,0.75,1.07,0.81,0.1256,-0.3391,1415
+BAJAJ_AUTO_NS,Bajaj Auto,Automotive & Two-Wheelers,Large-Cap,0.259,0.2625,0.74,1.0,0.74,0.1246,-0.3993,1415
+PRESTIGE_NS,Prestige Estates,Real Estate & Construction,Mid-Cap,0.3966,0.4611,0.72,1.08,1.07,0.2308,-0.6428,1415
+JSWSTEEL_NS,JSW Steel,Steel & Metallurgy,Large-Cap,0.2981,0.3325,0.7,0.92,1.24,0.1163,-0.4852,1415
+ADANIPORTS_NS,Adani Ports & SEZ,Ports & Logistics,Large-Cap,0.3321,0.3824,0.7,0.89,1.27,0.1482,-0.4693,1415
+ULTRACEMCO_NS,UltraTech Cement,Cement & Building Materials,Large-Cap,0.2467,0.263,0.69,0.98,0.96,0.0912,-0.3329,1415
+SBIN_NS,State Bank of India,PSU Banking,Large-Cap,0.2767,0.3099,0.68,0.89,1.24,0.0951,-0.4997,1415
+BHARATFORG_NS,Bharat Forge,Forgings & Auto Components,Mid-Cap,0.3035,0.3667,0.65,0.92,1.11,0.1348,-0.5295,1415
+GLD,SPDR Gold Trust,Global Commodity / Safe Haven,Global Macro / Index,0.1685,0.1646,0.63,0.85,0.03,0.1012,-0.1953,1320
+HINDALCO_NS,Hindalco Industries,Aluminium & Non-Ferrous Metals,Large-Cap,0.3032,0.3802,0.63,0.86,1.34,0.1128,-0.5591,1415
+FEDERALBNK_NS,Federal Bank,Mid-Cap Banking,Mid-Cap,0.2787,0.356,0.6,0.76,1.28,0.0937,-0.594,1415
+MPHASIS_NS,Mphasis,IT & BFSI Cloud Solutions,Mid-Cap,0.2731,0.3459,0.6,0.93,0.85,0.1282,-0.4319,1415
+LT_NS,Larsen & Toubro,Infrastructure & Capital Goods,Large-Cap,0.2288,0.2763,0.59,0.79,1.08,0.0623,-0.4818,1415
+CRSLDX,NIFTY 500 Index,Broad Market Benchmark (96% NSE),Global Macro / Index,0.1688,0.1745,0.59,0.64,0.97,0.0202,-0.3694,1403
+SPY,S&P 500 ETF (US),US Broad Equities,Global Macro / Index,0.1856,0.2078,0.58,0.7,0.35,0.0932,-0.3076,1320
+DLF_NS,DLF Limited,Real Estate Developer,Mid-Cap,0.2875,0.3858,0.58,0.82,1.46,0.0855,-0.516,1415
+ETERNAL_NS,Eternal Ltd (Zomato),Consumer Tech & Quick Commerce,Small-Cap,0.3354,0.4846,0.56,0.86,1.38,0.1597,-0.6885,1044
+TATASTEEL_NS,Tata Steel,Metals & Mining,Large-Cap,0.2637,0.355,0.56,0.77,1.23,0.0834,-0.4533,1415
+BAJFINANCE_NS,Bajaj Finance,NBFC & Consumer Lending,Large-Cap,0.2675,0.3646,0.56,0.7,1.43,0.0685,-0.5767,1415
+ICICIBANK_NS,ICICI Bank,Private Banking,Large-Cap,0.2262,0.2875,0.56,0.7,1.24,0.045,-0.4753,1415
+MARUTI_NS,Maruti Suzuki,Automotive,Large-Cap,0.2155,0.2761,0.55,0.74,0.92,0.064,-0.4087,1415
+CAMS_NS,CAMS India,Mutual Fund Infrastructure,Small-Cap,0.2539,0.3531,0.54,0.91,0.78,0.0976,-0.4445,1233
+NIFTY_50,NIFTY 50 Benchmark,Macro Benchmark Index,Global Macro / Index,0.1588,0.1756,0.53,0.6,1.0,0.0,-0.3717,1415
+NSEI,NIFTY 50 Index,Indian Benchmark Index,Global Macro / Index,0.1588,0.1756,0.53,0.6,1.0,-0.0,-0.3717,1415
+POWERGRID_NS,Power Grid Corporation,Power Transmission,Large-Cap,0.2095,0.2778,0.52,0.75,0.73,0.0758,-0.3093,1415
+TECHM_NS,Tech Mahindra,Information Technology,Large-Cap,0.2182,0.2975,0.51,0.7,0.93,0.0656,-0.4447,1415
+BSESN,BSE SENSEX,Indian Benchmark Index,Global Macro / Index,0.154,0.178,0.5,0.57,1.01,-0.0039,-0.3694,1408
+CIPLA_NS,Cipla,Pharmaceuticals & Respiratory,Large-Cap,0.1947,0.2618,0.5,0.81,0.43,0.0897,-0.2695,1415
+DRREDDY_NS,Dr. Reddy's Laboratories,Pharmaceuticals & Biotech,Large-Cap,0.1823,0.2392,0.49,0.73,0.43,0.0765,-0.2496,1415
+CYIENT_NS,Cyient,Engineering & Technology,Small-Cap,0.2582,0.3948,0.49,0.76,0.77,0.1212,-0.5774,1415
+INFY_NS,Infosys,Information Technology,Large-Cap,0.1894,0.2664,0.47,0.68,0.9,0.0401,-0.3236,1415
+RELIANCE_NS,Reliance Industries,Energy & Conglomerate,Large-Cap,0.1872,0.2777,0.44,0.61,1.11,0.0177,-0.4446,1415
+ONGC_NS,Oil & Natural Gas Corp,Oil & Gas Exploration,Large-Cap,0.2174,0.3643,0.42,0.56,0.99,0.0596,-0.4908,1415
+CENTRALBK_NS,Central Bank of India,PSU Banking,Small-Cap,0.2647,0.4911,0.41,0.69,0.85,0.1197,-0.5033,1415
+COALINDIA_NS,Coal India,Mining & Energy,Large-Cap,0.1861,0.3062,0.4,0.58,0.85,0.0413,-0.4424,1415
+BAJAJFINSV_NS,Bajaj Finserv,Financial Services & Insurance,Large-Cap,0.1926,0.3417,0.37,0.49,1.36,0.0003,-0.5787,1415
+WIPRO_NS,Wipro,Information Technology,Large-Cap,0.1638,0.2846,0.35,0.52,0.85,0.0188,-0.4449,1415
+ASTRAL_NS,Astral Ltd,Building Materials & Pipes,Mid-Cap,0.1776,0.3488,0.32,0.46,0.91,0.0276,-0.4662,1415
+HDFCBANK_NS,HDFC Bank,Private Banking,Large-Cap,0.1434,0.2501,0.31,0.41,1.05,-0.0203,-0.4046,1415
+AXISBANK_NS,Axis Bank,Private Banking,Large-Cap,0.1569,0.335,0.27,0.33,1.31,-0.0312,-0.5863,1415
+IDFCFIRSTB_NS,IDFC First Bank,Mid-Cap Banking,Mid-Cap,0.1675,0.381,0.27,0.38,1.31,-0.0204,-0.5997,1415
+ASIANPAINT_NS,Asian Paints,Consumer Paints & Home Decor,Large-Cap,0.1325,0.2457,0.27,0.36,0.67,0.005,-0.3452,1415
+ITC_NS,ITC Ltd,FMCG & Consumer,Large-Cap,0.1137,0.246,0.2,0.26,0.72,-0.0188,-0.3833,1415
+KOTAKBANK_NS,Kotak Mahindra Bank,Private Banking,Large-Cap,0.12,0.2832,0.19,0.26,1.06,-0.0449,-0.3612,1415
+TCS_NS,Tata Consultancy Services,Information Technology,Large-Cap,0.099,0.2334,0.15,0.21,0.75,-0.0364,-0.3185,1415
+NESTLEIND_NS,Nestle India,FMCG Foods & Nutrition,Large-Cap,0.0951,0.2099,0.14,0.22,0.49,-0.0155,-0.2305,1415
+SONACOMS_NS,Sona BLW,EV Powertrains & Components,Small-Cap,0.0584,0.3841,-0.02,-0.03,1.02,-0.0841,-0.6116,1063
+HINDUNILVR_NS,Hindustan Unilever,FMCG Consumer,Large-Cap,0.0525,0.2209,-0.06,-0.09,0.5,-0.0594,-0.2923,1415

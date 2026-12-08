@@ -1,0 +1,31 @@
+file_name,column_name,definition
+transactions.csv,transaction_id,Unique ledger transaction ID
+transactions.csv,date,Transaction date; ISO YYYY-MM-DD; range 2017-01-01 to 2026-09-30
+transactions.csv,account_id,BANK001/BANK002/BANK003 or CARD001/CARD002
+transactions.csv,transaction_type,"Income, Expense, Transfer, Card purchase, Card bill payment, Loan payment, Asset purchase"
+transactions.csv,category,Business-readable category for analysis
+transactions.csv,amount_inr,Positive transaction amount; use direction to determine inflow/outflow
+transactions.csv,direction,IN or OUT relative to the account; card liability uses special rules described in notes
+transactions.csv,reconciliation_scope,memo_only_excluded_from_balance flags lender-funded purchase settlement memo rows
+investments.csv,investment_transaction_id,Unique investment purchase transaction ID
+investments.csv,investment_id,Reference to investments_master.csv
+investments.csv,units,"Units purchased, computed as amount divided by assumed NAV"
+portfolio_valuations.csv,market_value_inr,Units held multiplied by synthetic assumed NAV at month end
+portfolio_valuations.csv,cumulative_invested_capital_inr,Sum of synthetic buy contributions; redemptions are not modeled
+loan_schedule.csv,interest_component_inr,Estimated monthly interest based on synthetic principal/rate assumptions
+loan_schedule.csv,principal_component_inr,EMI amount less estimated interest
+monthly_summary.csv,living_expenses_and_debt_payments_inr,"Includes normal expenses, card purchases and loan EMIs; excludes card repayments to avoid double-counting"
+monthly_summary.csv,investment_funding_transfers_inr,Transfer from primary account to investment funding account; actual purchases recorded in investments.csv
+monthly_summary.csv,home_down_payment_inr,"Down payment treated as property acquisition, not ordinary consumption"
+transactions.csv,running_balance_inr,"Running account balance after transaction; for CARD accounts, positive means outstanding payable liability."
+accounts.csv,BANK004,Accumulated savings / term-deposit reserve with opening balance used to fund the 2025 home down payment; synthetic scenario assumption.
+transactions.csv,itemized components,Expense and card-purchase rows are split into smaller synthetic purchase-level records; components preserve the original monthly category totals.
+investments_master.csv,holding_name,Includes synthetic fund-style holdings and real listed company names for direct-equity examples; Rahul-specific ownership is fictional.
+investments_master.csv,benchmark_note,"For direct equity, contains the real ticker symbol and a warning that purchase data and returns are synthetic."
+investments.csv,nav_inr,Assumed synthetic NAV/stock price; not actual historical market pricing.
+investments.csv,notes,Identifies simulated direct-equity purchase rows and clarifies that real company names do not imply real investor transactions.
+portfolio_valuations.csv,assumed_nav_inr,Synthetic assumed fund NAV or stock price used for illustrative valuations; not actual historical market data.
+real_stock_annual_history.csv,annual_close_inr_or_latest_available_close,Source-reported annual closing price; 2026 values are partial-year/latest available values as of the recorded source date.
+real_stock_annual_history.csv,annual_price_return_pct,Source-reported annual price return percentage; conventions may vary by provider and corporate-action adjustment basis.
+real_stock_annual_history.csv,source_url,Public historical market-data page used as the source for the annual summary values.
+investments.csv,nav_inr,"For the fictional Rahul scenario this is a simulated NAV/price assumption, not the actual market price. See real_stock_annual_history.csv for separate actual annual market reference data."

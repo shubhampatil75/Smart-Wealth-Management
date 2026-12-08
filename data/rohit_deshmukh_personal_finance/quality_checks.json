@@ -1,0 +1,13 @@
+{
+  "scenario": "Rohit Deshmukh synthetic household finance",
+  "transaction_rows": 27025,
+  "period_start": "2017-01-01",
+  "period_end": "2026-09-30",
+  "synthetic_personal_data": true,
+  "verified_historical_prices_embedded": false,
+  "notes": [
+    "Portfolio trades and valuations are simulated.",
+    "Real listed company names are used.",
+    "Account balances are simplified and not fully reconciled."
+  ]
+}

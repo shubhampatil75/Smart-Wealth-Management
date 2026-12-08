@@ -1,0 +1,17 @@
+{
+  "date_start": "2017-01-01",
+  "date_end": "2026-09-30",
+  "transactions_rows": 30736,
+  "investment_transaction_rows": 1165,
+  "investment_holding_count": 10,
+  "portfolio_valuation_rows": 1170,
+  "all_data_synthetic": true,
+  "real_company_names_added": [
+    "Reliance Industries Ltd (RELIANCE)",
+    "HDFC Bank Ltd (HDFCBANK)",
+    "Infosys Ltd (INFY)",
+    "Tata Motors Ltd (TATAMOTORS)",
+    "Eternal Ltd (ETERNAL; formerly Zomato Ltd)"
+  ],
+  "warning": "Company names/tickers are real; all investor-specific purchases, dates, prices, units and returns are fictional. Stock prices are simulated and are not historical quotes."
+}

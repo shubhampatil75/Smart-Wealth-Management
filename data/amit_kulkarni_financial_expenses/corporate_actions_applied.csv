@@ -1,0 +1,4 @@
+date,ticker,company,action,ratio,qty_before,qty_after
+2019-09-19,HDFCBANK.NS,HDFC Bank,split 2:1 (face value 2 -> 1),2.0,14,28
+2024-10-28,RELIANCE.NS,Reliance Industries,bonus 1:1,2.0,88,176
+2025-08-26,HDFCBANK.NS,HDFC Bank,bonus 1:1,2.0,124,248

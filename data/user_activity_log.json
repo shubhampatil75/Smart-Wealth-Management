@@ -1,0 +1,324 @@
+[
+  {
+    "timestamp": "2026-11-03 19:10:29",
+    "username": "rahul_sharma_98",
+    "role": "CLIENT",
+    "action": "Session Authentication",
+    "details": "User rahul_sharma_98 logged in successfully"
+  },
+  {
+    "timestamp": "2026-10-30 20:39:32",
+    "username": "rahul_sharma_98",
+    "role": "CLIENT",
+    "action": "Session Authentication",
+    "details": "User rahul_sharma_98 logged in successfully"
+  },
+  {
+    "timestamp": "2026-10-30 20:38:30",
+    "username": "amit_kulkarni_45",
+    "role": "CLIENT",
+    "action": "Session Authentication",
+    "details": "User amit_kulkarni_45 logged in successfully"
+  },
+  {
+    "timestamp": "2026-10-30 20:35:09",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "Session Authentication",
+    "details": "User rohit_deshmukh_124 logged in successfully"
+  },
+  {
+    "timestamp": "2026-10-30 20:35:09",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "Session Authentication",
+    "details": "User rohit_deshmukh_124 logged in successfully"
+  },
+  {
+    "timestamp": "2026-10-30 20:35:09",
+    "username": "amit_kulkarni_45",
+    "role": "CLIENT",
+    "action": "Session Authentication",
+    "details": "User amit_kulkarni_45 logged in successfully"
+  },
+  {
+    "timestamp": "2026-10-30 20:35:09",
+    "username": "amit",
+    "role": "CLIENT",
+    "action": "Session Authentication",
+    "details": "User amit logged in successfully"
+  },
+  {
+    "timestamp": "2026-10-30 20:35:09",
+    "username": "rahul_sharma_98",
+    "role": "CLIENT",
+    "action": "Session Authentication",
+    "details": "User rahul_sharma_98 logged in successfully"
+  },
+  {
+    "timestamp": "2026-10-30 20:35:09",
+    "username": "rahul",
+    "role": "CLIENT",
+    "action": "Session Authentication",
+    "details": "User rahul logged in successfully"
+  },
+  {
+    "timestamp": "2026-10-30 20:35:09",
+    "username": "admin",
+    "role": "ADMIN",
+    "action": "Session Authentication",
+    "details": "Senior Advisor portal login verified"
+  },
+  {
+    "timestamp": "2026-10-30 20:35:09",
+    "username": "admin",
+    "role": "ADMIN",
+    "action": "Session Authentication",
+    "details": "Senior Advisor portal login verified"
+  },
+  {
+    "timestamp": "2026-10-30 18:54:08",
+    "username": "rahul",
+    "role": "CLIENT",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Rahul Sharma"
+  },
+  {
+    "timestamp": "2026-10-30 13:53:15",
+    "username": "admin",
+    "role": "ADMIN",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Senior Advisor Desk"
+  },
+  {
+    "timestamp": "2026-10-29 14:24:31",
+    "username": "rahul",
+    "role": "CLIENT",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Rahul Sharma"
+  },
+  {
+    "timestamp": "2026-10-29 13:01:25",
+    "username": "rahul",
+    "role": "CLIENT",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Rahul Sharma"
+  },
+  {
+    "timestamp": "2026-10-29 00:36:04",
+    "username": "admin",
+    "role": "ADMIN",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Senior Advisor Desk"
+  },
+  {
+    "timestamp": "2026-10-29 00:34:56",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Rohit Deshmukh"
+  },
+  {
+    "timestamp": "2026-10-27 10:34:20",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Rohit Deshmukh"
+  },
+  {
+    "timestamp": "2026-10-27 10:34:01",
+    "username": "amit",
+    "role": "CLIENT",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Amit Kulkarni"
+  },
+  {
+    "timestamp": "2026-10-27 10:33:45",
+    "username": "rahul",
+    "role": "CLIENT",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Rahul Sharma"
+  },
+  {
+    "timestamp": "2026-10-27 10:33:29",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Rohit Deshmukh"
+  },
+  {
+    "timestamp": "2026-10-27 10:25:39",
+    "username": "admin",
+    "role": "ADMIN",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Senior Advisor Desk"
+  },
+  {
+    "timestamp": "2026-10-27 10:11:27",
+    "username": "admin",
+    "role": "ADMIN",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Senior Advisor Desk"
+  },
+  {
+    "timestamp": "2026-10-27 09:29:20",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Rohit Deshmukh"
+  },
+  {
+    "timestamp": "2026-10-26 19:52:54",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Rohit Deshmukh"
+  },
+  {
+    "timestamp": "2026-10-26 19:19:22",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Rohit Deshmukh"
+  },
+  {
+    "timestamp": "2026-10-26 19:12:23",
+    "username": "admin",
+    "role": "ADMIN",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Senior Advisor Desk"
+  },
+  {
+    "timestamp": "2026-10-26 19:11:39",
+    "username": "rahul",
+    "role": "CLIENT",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Rahul Sharma"
+  },
+  {
+    "timestamp": "2026-10-26 11:50:21",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "Multi-Statement Ingestion",
+    "details": "Ingested 13 files (28620 txns, 93 deduped in 12.264s)"
+  },
+  {
+    "timestamp": "2026-10-26 11:49:41",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Rohit Deshmukh"
+  },
+  {
+    "timestamp": "2026-10-26 11:34:42",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Rohit Deshmukh"
+  },
+  {
+    "timestamp": "2026-10-26 11:32:12",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Rohit Deshmukh"
+  },
+  {
+    "timestamp": "2026-10-26 11:30:06",
+    "username": "admin",
+    "role": "ADMIN",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Senior Advisor Desk"
+  },
+  {
+    "timestamp": "2026-10-26 03:42:18",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "Multi-Account Starter Demo",
+    "details": "Ingested 3 accounts (34 txns)"
+  },
+  {
+    "timestamp": "2026-10-26 03:42:03",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "Session Authentication",
+    "details": "User rohit_deshmukh_124 logged in successfully"
+  },
+  {
+    "timestamp": "2026-10-26 03:40:55",
+    "username": "amit",
+    "role": "CLIENT",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Amit Kulkarni"
+  },
+  {
+    "timestamp": "2026-10-26 03:39:44",
+    "username": "rahul",
+    "role": "CLIENT",
+    "action": "Session Authentication",
+    "details": "User rahul logged in successfully"
+  },
+  {
+    "timestamp": "2026-10-26 03:37:15",
+    "username": "admin",
+    "role": "ADMIN",
+    "action": "Session Authentication",
+    "details": "Senior Advisor portal login verified"
+  },
+  {
+    "timestamp": "2026-10-26 03:33:12",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "Session Authentication",
+    "details": "User rohit_deshmukh_124 logged in successfully"
+  },
+  {
+    "timestamp": "2026-10-26 03:05:53",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "Starter Statement Ingested",
+    "details": "Processed 35 starter transactions"
+  },
+  {
+    "timestamp": "2026-10-26 03:02:03",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "Session Authentication",
+    "details": "User rohit_deshmukh_124 logged in successfully"
+  },
+  {
+    "timestamp": "2026-10-26 03:00:54",
+    "username": "amit",
+    "role": "CLIENT",
+    "action": "1-Click Demo Login",
+    "details": "Instant login as Amit Kulkarni"
+  },
+  {
+    "timestamp": "2026-10-26 02:58:02",
+    "username": "admin",
+    "role": "ADMIN",
+    "action": "Session Authentication",
+    "details": "Senior Advisor portal login verified"
+  },
+  {
+    "timestamp": "2026-10-26 02:49:37",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "Starter Statement Ingested",
+    "details": "Processed 35 starter transactions"
+  },
+  {
+    "timestamp": "2026-10-26 02:49:22",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "Session Authentication",
+    "details": "User rohit_deshmukh_124 logged in successfully"
+  },
+  {
+    "timestamp": "2026-10-26 01:59:22",
+    "username": "rohit_deshmukh_124",
+    "role": "CLIENT",
+    "action": "Account Registration",
+    "details": "New profile created for Rohit Deshmukh (Pune, Maharashtra, Mechanical Design Engineer)"
+  }
+]

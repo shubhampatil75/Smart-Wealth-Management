@@ -1,0 +1,158 @@
+{
+    "Longitudinal Span": {
+        "Rahul": "117 Months (Jan 2017 – Sep 2026)",
+        "Amit": "117 Months (Jan 2017 – Sep 2026)",
+        "Rohit": "117 Months (Jan 2017 – Sep 2026)",
+        "Category": "Profile & Inflow Dynamics"
+    },
+    "Transaction Count": {
+        "Rahul": "31,887 transactions",
+        "Amit": "24,845 transactions",
+        "Rohit": "27,025 transactions",
+        "Category": "Profile & Inflow Dynamics"
+    },
+    "Profile & Life Stage": {
+        "Rahul": "Single / Independent, IT Professional (Pune)",
+        "Amit": "Married, 1 Child (Age 5), Tech Architect (Wakad)",
+        "Rohit": "Married, 1 Toddler (born 2024), Mechanical Eng (Pune)",
+        "Category": "Profile & Inflow Dynamics"
+    },
+    "Gross Inflow / Total Income": {
+        "Rahul": "₹1,45,80,684 (₹1.46 Cr)",
+        "Amit": "₹1,73,73,000 (₹1.74 Cr)",
+        "Rohit": "₹88,45,473 (~₹88.45 Lakh)",
+        "Category": "Profile & Inflow Dynamics"
+    },
+    "Starting Salary (Jan 2017)": {
+        "Rahul": "₹72,301 / month",
+        "Amit": "₹61,000 / month",
+        "Rohit": "₹25,000 / month",
+        "Category": "Profile & Inflow Dynamics"
+    },
+    "Latest Monthly Income (Sep 2026)": {
+        "Rahul": "₹1,65,193 / month",
+        "Amit": "₹1,93,079 / month",
+        "Rohit": "₹1,24,879 / month (Dual-Earner)",
+        "Category": "Profile & Inflow Dynamics"
+    },
+    "Career Salary Growth Velocity": {
+        "Rahul": "+128.5% over 10 years",
+        "Amit": "+216.5% over 10 years",
+        "Rohit": "+399.5% over 10 years (Fastest Inflow Multiplier 🚀)",
+        "Category": "Profile & Inflow Dynamics"
+    },
+    "Total Living Expenses & EMIs": {
+        "Rahul": "₹91,25,829 (~₹91.26 Lakh)",
+        "Amit": "₹1,38,36,000 (~₹1.38 Crore)",
+        "Rohit": "₹78,13,543 (~₹78.14 Lakh)",
+        "Category": "Spending & Savings Rate"
+    },
+    "Cumulative Net Savings": {
+        "Rahul": "₹54,54,855 (~₹54.55 Lakh)",
+        "Amit": "₹35,37,000 (~₹35.37 Lakh)",
+        "Rohit": "₹10,31,930 (~₹10.32 Lakh)",
+        "Category": "Spending & Savings Rate"
+    },
+    "10-Year Career Savings Rate": {
+        "Rahul": "37.41% (Highest Frugality 🏆)",
+        "Amit": "20.36% (Balanced Family Lifestyle)",
+        "Rohit": "11.67% (Capitalized into Home Purchase)",
+        "Category": "Spending & Savings Rate"
+    },
+    "50/30/20 Rule: Needs Share": {
+        "Rahul": "52.8% of Living Outflows",
+        "Amit": "58.4% of Living Outflows",
+        "Rohit": "62.5% of Living Outflows (Family Priority)",
+        "Category": "Spending & Savings Rate"
+    },
+    "50/30/20 Rule: Wants Share": {
+        "Rahul": "47.2% of Living Outflows",
+        "Amit": "41.6% of Living Outflows",
+        "Rohit": "37.5% of Living Outflows",
+        "Category": "Spending & Savings Rate"
+    },
+    "Current Monthly Burn Rate": {
+        "Rahul": "₹1,39,500/mo (₹55K bills + ₹84.5K EMI)",
+        "Amit": "₹1,26,900/mo (₹52.4K bills + ₹74.5K EMI)",
+        "Rohit": "₹84,762/mo (₹41.4K bills + ₹43.4K EMI)",
+        "Category": "Spending & Savings Rate"
+    },
+    "Free Monthly Cash Surplus": {
+        "Rahul": "₹25,693 / month",
+        "Amit": "₹66,179 / month (Top Cashflow Driver)",
+        "Rohit": "₹31,722 / month (25.4% monthly savings rate)",
+        "Category": "Spending & Savings Rate"
+    },
+    "Real Estate Asset (Pune 2BHK)": {
+        "Rahul": "₹1,40,00,000 (Bought Apr 2025 for ₹1.35 Cr)",
+        "Amit": "₹1,64,08,000 (Bought Jan 2024 for ₹1.45 Cr)",
+        "Rohit": "₹72,00,000 (Bought Apr 2025 for ₹65.0 Lakh)",
+        "Category": "Real Estate & Debt Amortization"
+    },
+    "Home Loan Outstanding Balance": {
+        "Rahul": "₹1,03,17,767 (17 EMIs, ₹0 prepayments)",
+        "Amit": "₹84,46,472 (32 EMIs + 2 Prepayments ₹3.5L)",
+        "Rohit": "₹48,56,313 (17 EMIs, ₹0 prepayments)",
+        "Category": "Real Estate & Debt Amortization"
+    },
+    "Net Home Equity Created": {
+        "Rahul": "₹36,82,233 (26.3% of Property Value)",
+        "Amit": "₹79,61,528 (48.5% of Property Value - Leader 🏆)",
+        "Rohit": "₹23,43,687 (32.6% of Property Value)",
+        "Category": "Real Estate & Debt Amortization"
+    },
+    "Liquid Bank Cash Reserves": {
+        "Rahul": "₹32,10,533 (Cash-heavy in SBI/HDFC)",
+        "Amit": "₹10,49,507 (Lean buffer in HDFC/SBI)",
+        "Rohit": "₹14,50,000 (HDFC ₹8.5L + ICICI ₹6.0L)",
+        "Category": "Consolidated Balance Sheet"
+    },
+    "Emergency Buffer Runway": {
+        "Rahul": "11.5 Months (vs routine OpEx bills)",
+        "Amit": "7.5 Months (vs full living burn)",
+        "Rohit": "17.1 Months (Longest Family Fortress 🛡️)",
+        "Category": "Consolidated Balance Sheet"
+    },
+    "Equity Portfolio Invested": {
+        "Rahul": "₹29,95,788 (10 holdings: 5 Stocks + 5 Funds)",
+        "Amit": "₹5,73,600 (6 concentrated high-growth stocks)",
+        "Rohit": "₹13,82,346 (7 holdings: 5 Stocks + 1 Index + Gold)",
+        "Category": "Equities & Capital Alpha"
+    },
+    "Equity Portfolio Current Valuation": {
+        "Rahul": "₹57,95,048 (Systematic Compounding Anchor)",
+        "Amit": "₹16,87,915 (High-Conviction Satellite Book)",
+        "Rohit": "₹25,75,465 (Balanced Growth & Defense)",
+        "Category": "Equities & Capital Alpha"
+    },
+    "Equity Portfolio Net Gain & Return": {
+        "Rahul": "+₹27,99,260 (+93.44% Net Gain)",
+        "Amit": "+₹11,14,315 (+194.25% Net Gain - 7x Alpha 🚀)",
+        "Rohit": "+₹11,93,119 (+86.31% Net Gain - Tata Motors +181.6% 🏎️)",
+        "Category": "Equities & Capital Alpha"
+    },
+    "Total Consolidated Assets (Sep 2026)": {
+        "Rahul": "₹2,30,05,581 (~₹2.30 Crore)",
+        "Amit": "₹2,07,73,580 (~₹2.08 Crore)",
+        "Rohit": "₹1,12,25,465 (~₹1.12 Crore)",
+        "Category": "Consolidated Balance Sheet"
+    },
+    "Total Liabilities (Debt Outstanding)": {
+        "Rahul": "₹1,03,61,017 (Home Loan + ₹43K card debt)",
+        "Amit": "₹84,75,054 (Home Loan + revolving balance)",
+        "Rohit": "₹48,56,313 (Home Loan, ₹0 credit card debt)",
+        "Category": "Consolidated Balance Sheet"
+    },
+    "Consolidated Net Worth": {
+        "Rahul": "₹1,26,44,564 (~₹1.26 Crore)",
+        "Amit": "₹1,22,98,526 (~₹1.23 Crore)",
+        "Rohit": "₹63,69,152 (~₹63.69 Lakh)",
+        "Category": "Consolidated Balance Sheet"
+    },
+    "Financial Health Grade": {
+        "Rahul": "85.0 / 100 (Institutional Grade AAA)",
+        "Amit": "80.4 / 100 (Prime Grade AA)",
+        "Rohit": "78.2 / 100 (Prime Grade AA)",
+        "Category": "Consolidated Balance Sheet"
+    }
+}

@@ -1,0 +1,1023 @@
+{
+    "sector_leaders_registry": {
+        "CRSLDX": {
+            "name": "NIFTY 500 Index",
+            "sector": "Broad Market Benchmark (96% NSE)",
+            "cap_tier": "Global Macro / Index"
+        },
+        "NSEI": {
+            "name": "NIFTY 50 Index",
+            "sector": "Indian Benchmark Index",
+            "cap_tier": "Global Macro / Index"
+        },
+        "BSESN": {
+            "name": "BSE SENSEX",
+            "sector": "Indian Benchmark Index",
+            "cap_tier": "Global Macro / Index"
+        },
+        "SPY": {
+            "name": "S&P 500 ETF (US)",
+            "sector": "US Broad Equities",
+            "cap_tier": "Global Macro / Index"
+        },
+        "GLD": {
+            "name": "SPDR Gold Trust",
+            "sector": "Global Commodity / Safe Haven",
+            "cap_tier": "Global Macro / Index"
+        },
+        "RELIANCE_NS": {
+            "name": "Reliance Industries",
+            "sector": "Energy & Conglomerate",
+            "cap_tier": "Large-Cap"
+        },
+        "TCS_NS": {
+            "name": "Tata Consultancy Services",
+            "sector": "Information Technology",
+            "cap_tier": "Large-Cap"
+        },
+        "HDFCBANK_NS": {
+            "name": "HDFC Bank",
+            "sector": "Private Banking",
+            "cap_tier": "Large-Cap"
+        },
+        "INFY_NS": {
+            "name": "Infosys",
+            "sector": "Information Technology",
+            "cap_tier": "Large-Cap"
+        },
+        "ICICIBANK_NS": {
+            "name": "ICICI Bank",
+            "sector": "Private Banking",
+            "cap_tier": "Large-Cap"
+        },
+        "SBIN_NS": {
+            "name": "State Bank of India",
+            "sector": "PSU Banking",
+            "cap_tier": "Large-Cap"
+        },
+        "KOTAKBANK_NS": {
+            "name": "Kotak Mahindra Bank",
+            "sector": "Private Banking",
+            "cap_tier": "Large-Cap"
+        },
+        "AXISBANK_NS": {
+            "name": "Axis Bank",
+            "sector": "Private Banking",
+            "cap_tier": "Large-Cap"
+        },
+        "BAJFINANCE_NS": {
+            "name": "Bajaj Finance",
+            "sector": "NBFC & Consumer Lending",
+            "cap_tier": "Large-Cap"
+        },
+        "BAJAJFINSV_NS": {
+            "name": "Bajaj Finserv",
+            "sector": "Financial Services & Insurance",
+            "cap_tier": "Large-Cap"
+        },
+        "BHARTIARTL_NS": {
+            "name": "Bharti Airtel",
+            "sector": "Telecommunications",
+            "cap_tier": "Large-Cap"
+        },
+        "ITC_NS": {
+            "name": "ITC Ltd",
+            "sector": "FMCG & Consumer",
+            "cap_tier": "Large-Cap"
+        },
+        "HINDUNILVR_NS": {
+            "name": "Hindustan Unilever",
+            "sector": "FMCG Consumer",
+            "cap_tier": "Large-Cap"
+        },
+        "NESTLEIND_NS": {
+            "name": "Nestle India",
+            "sector": "FMCG Foods & Nutrition",
+            "cap_tier": "Large-Cap"
+        },
+        "TATACONSUM_NS": {
+            "name": "Tata Consumer Products",
+            "sector": "FMCG Foods & Beverages",
+            "cap_tier": "Large-Cap"
+        },
+        "ASIANPAINT_NS": {
+            "name": "Asian Paints",
+            "sector": "Consumer Paints & Home Decor",
+            "cap_tier": "Large-Cap"
+        },
+        "TITAN_NS": {
+            "name": "Titan Company",
+            "sector": "Consumer Jewellery & Watches",
+            "cap_tier": "Large-Cap"
+        },
+        "LT_NS": {
+            "name": "Larsen & Toubro",
+            "sector": "Infrastructure & Capital Goods",
+            "cap_tier": "Large-Cap"
+        },
+        "MARUTI_NS": {
+            "name": "Maruti Suzuki",
+            "sector": "Automotive",
+            "cap_tier": "Large-Cap"
+        },
+        "MM_NS": {
+            "name": "Mahindra & Mahindra",
+            "sector": "Automotive & Tractors",
+            "cap_tier": "Large-Cap"
+        },
+        "EICHERMOT_NS": {
+            "name": "Eicher Motors",
+            "sector": "Automotive (Royal Enfield)",
+            "cap_tier": "Large-Cap"
+        },
+        "BAJAJ_AUTO_NS": {
+            "name": "Bajaj Auto",
+            "sector": "Automotive & Two-Wheelers",
+            "cap_tier": "Large-Cap"
+        },
+        "SUNPHARMA_NS": {
+            "name": "Sun Pharma",
+            "sector": "Pharmaceuticals",
+            "cap_tier": "Large-Cap"
+        },
+        "DRREDDY_NS": {
+            "name": "Dr. Reddy's Laboratories",
+            "sector": "Pharmaceuticals & Biotech",
+            "cap_tier": "Large-Cap"
+        },
+        "CIPLA_NS": {
+            "name": "Cipla",
+            "sector": "Pharmaceuticals & Respiratory",
+            "cap_tier": "Large-Cap"
+        },
+        "APOLLOHOSP_NS": {
+            "name": "Apollo Hospitals",
+            "sector": "Healthcare & Diagnostics",
+            "cap_tier": "Large-Cap"
+        },
+        "NTPC_NS": {
+            "name": "NTPC Limited",
+            "sector": "Power Generation",
+            "cap_tier": "Large-Cap"
+        },
+        "POWERGRID_NS": {
+            "name": "Power Grid Corporation",
+            "sector": "Power Transmission",
+            "cap_tier": "Large-Cap"
+        },
+        "ONGC_NS": {
+            "name": "Oil & Natural Gas Corp",
+            "sector": "Oil & Gas Exploration",
+            "cap_tier": "Large-Cap"
+        },
+        "COALINDIA_NS": {
+            "name": "Coal India",
+            "sector": "Mining & Energy",
+            "cap_tier": "Large-Cap"
+        },
+        "TATASTEEL_NS": {
+            "name": "Tata Steel",
+            "sector": "Metals & Mining",
+            "cap_tier": "Large-Cap"
+        },
+        "JSWSTEEL_NS": {
+            "name": "JSW Steel",
+            "sector": "Steel & Metallurgy",
+            "cap_tier": "Large-Cap"
+        },
+        "HINDALCO_NS": {
+            "name": "Hindalco Industries",
+            "sector": "Aluminium & Non-Ferrous Metals",
+            "cap_tier": "Large-Cap"
+        },
+        "ULTRACEMCO_NS": {
+            "name": "UltraTech Cement",
+            "sector": "Cement & Building Materials",
+            "cap_tier": "Large-Cap"
+        },
+        "GRASIM_NS": {
+            "name": "Grasim Industries",
+            "sector": "Materials & Chemicals",
+            "cap_tier": "Large-Cap"
+        },
+        "ADANIENT_NS": {
+            "name": "Adani Enterprises",
+            "sector": "Conglomerate & Incubator",
+            "cap_tier": "Large-Cap"
+        },
+        "ADANIPORTS_NS": {
+            "name": "Adani Ports & SEZ",
+            "sector": "Ports & Logistics",
+            "cap_tier": "Large-Cap"
+        },
+        "WIPRO_NS": {
+            "name": "Wipro",
+            "sector": "Information Technology",
+            "cap_tier": "Large-Cap"
+        },
+        "HCLTECH_NS": {
+            "name": "HCL Technologies",
+            "sector": "Information Technology",
+            "cap_tier": "Large-Cap"
+        },
+        "TECHM_NS": {
+            "name": "Tech Mahindra",
+            "sector": "Information Technology",
+            "cap_tier": "Large-Cap"
+        },
+        "TRENT_NS": {
+            "name": "Trent Ltd (Zudio/Westside)",
+            "sector": "Retail & Apparel",
+            "cap_tier": "Mid-Cap"
+        },
+        "DIXON_NS": {
+            "name": "Dixon Technologies",
+            "sector": "Electronics Manufacturing Services",
+            "cap_tier": "Mid-Cap"
+        },
+        "HAL_NS": {
+            "name": "Hindustan Aeronautics",
+            "sector": "Defense & Aerospace",
+            "cap_tier": "Mid-Cap"
+        },
+        "BEL_NS": {
+            "name": "Bharat Electronics",
+            "sector": "Defense Electronics & Radar",
+            "cap_tier": "Mid-Cap"
+        },
+        "TATAPOWER_NS": {
+            "name": "Tata Power",
+            "sector": "Power & Renewable Energy",
+            "cap_tier": "Mid-Cap"
+        },
+        "POLYCAB_NS": {
+            "name": "Polycab India",
+            "sector": "Electricals & Cables",
+            "cap_tier": "Mid-Cap"
+        },
+        "PERSISTENT_NS": {
+            "name": "Persistent Systems",
+            "sector": "IT & Digital Cloud",
+            "cap_tier": "Mid-Cap"
+        },
+        "COFORGE_NS": {
+            "name": "Coforge",
+            "sector": "IT Services & AI Engineering",
+            "cap_tier": "Mid-Cap"
+        },
+        "MPHASIS_NS": {
+            "name": "Mphasis",
+            "sector": "IT & BFSI Cloud Solutions",
+            "cap_tier": "Mid-Cap"
+        },
+        "TATACOMM_NS": {
+            "name": "Tata Communications",
+            "sector": "Digital Infrastructure",
+            "cap_tier": "Mid-Cap"
+        },
+        "CUMMINSIND_NS": {
+            "name": "Cummins India",
+            "sector": "Industrial Power & Machinery",
+            "cap_tier": "Mid-Cap"
+        },
+        "MAXHEALTH_NS": {
+            "name": "Max Healthcare",
+            "sector": "Healthcare & Hospitals",
+            "cap_tier": "Mid-Cap"
+        },
+        "BHARATFORG_NS": {
+            "name": "Bharat Forge",
+            "sector": "Forgings & Auto Components",
+            "cap_tier": "Mid-Cap"
+        },
+        "ASTRAL_NS": {
+            "name": "Astral Ltd",
+            "sector": "Building Materials & Pipes",
+            "cap_tier": "Mid-Cap"
+        },
+        "FEDERALBNK_NS": {
+            "name": "Federal Bank",
+            "sector": "Mid-Cap Banking",
+            "cap_tier": "Mid-Cap"
+        },
+        "IDFCFIRSTB_NS": {
+            "name": "IDFC First Bank",
+            "sector": "Mid-Cap Banking",
+            "cap_tier": "Mid-Cap"
+        },
+        "INDIANB_NS": {
+            "name": "Indian Bank",
+            "sector": "Mid-Cap PSU Banking",
+            "cap_tier": "Mid-Cap"
+        },
+        "PRESTIGE_NS": {
+            "name": "Prestige Estates",
+            "sector": "Real Estate & Construction",
+            "cap_tier": "Mid-Cap"
+        },
+        "DLF_NS": {
+            "name": "DLF Limited",
+            "sector": "Real Estate Developer",
+            "cap_tier": "Mid-Cap"
+        },
+        "CDSL_NS": {
+            "name": "CDSL India",
+            "sector": "FinTech & Depository",
+            "cap_tier": "Small-Cap"
+        },
+        "BSE_NS": {
+            "name": "BSE Limited",
+            "sector": "Stock Exchange & Capital Markets",
+            "cap_tier": "Small-Cap"
+        },
+        "ANGELONE_NS": {
+            "name": "Angel One",
+            "sector": "FinTech & Broking",
+            "cap_tier": "Small-Cap"
+        },
+        "CAMS_NS": {
+            "name": "CAMS India",
+            "sector": "Mutual Fund Infrastructure",
+            "cap_tier": "Small-Cap"
+        },
+        "KPITTECH_NS": {
+            "name": "KPIT Technologies",
+            "sector": "Auto Software & EV Tech",
+            "cap_tier": "Small-Cap"
+        },
+        "SUZLON_NS": {
+            "name": "Suzlon Energy",
+            "sector": "Renewable Wind Energy",
+            "cap_tier": "Small-Cap"
+        },
+        "MAZDOCK_NS": {
+            "name": "Mazagon Dock",
+            "sector": "Defence & Shipbuilding",
+            "cap_tier": "Small-Cap"
+        },
+        "KAYNES_NS": {
+            "name": "Kaynes Technology",
+            "sector": "Electronics & IoT Manufacturing",
+            "cap_tier": "Small-Cap"
+        },
+        "SONACOMS_NS": {
+            "name": "Sona BLW",
+            "sector": "EV Powertrains & Components",
+            "cap_tier": "Small-Cap"
+        },
+        "TANLA_NS": {
+            "name": "Tanla Platforms",
+            "sector": "Cloud Communications & CPaaS",
+            "cap_tier": "Small-Cap"
+        },
+        "CYIENT_NS": {
+            "name": "Cyient",
+            "sector": "Engineering & Technology",
+            "cap_tier": "Small-Cap"
+        },
+        "IRFC_NS": {
+            "name": "Indian Railway Finance Corp",
+            "sector": "Railway Infrastructure Finance",
+            "cap_tier": "Small-Cap"
+        },
+        "RVNL_NS": {
+            "name": "Rail Vikas Nigam",
+            "sector": "Railway Engineering & EPC",
+            "cap_tier": "Small-Cap"
+        },
+        "HUDCO_NS": {
+            "name": "HUDCO",
+            "sector": "Housing & Urban Infrastructure",
+            "cap_tier": "Small-Cap"
+        },
+        "CENTRALBK_NS": {
+            "name": "Central Bank of India",
+            "sector": "PSU Banking",
+            "cap_tier": "Small-Cap"
+        },
+        "ETERNAL_NS": {
+            "name": "Eternal Ltd (Zomato)",
+            "sector": "Consumer Tech & Quick Commerce",
+            "cap_tier": "Small-Cap"
+        }
+    },
+    "baskets_results": {
+        "Ultimate All-in-One Global Wealth": {
+            "max_sharpe": {
+                "return": 0.2041,
+                "volatility": 0.1315,
+                "sharpe": 1.06,
+                "weights": {
+                    "NSEI": 0.0,
+                    "CRSLDX": 0.0312,
+                    "BSESN": 0.0,
+                    "SPY": 0.2243,
+                    "GLD": 0.4191,
+                    "RELIANCE_NS": 0.0,
+                    "TCS_NS": 0.0,
+                    "HDFCBANK_NS": 0.0,
+                    "INFY_NS": 0.0195,
+                    "BHARTIARTL_NS": 0.3059
+                }
+            },
+            "min_volatility": {
+                "return": 0.1651,
+                "volatility": 0.1152,
+                "sharpe": 0.87,
+                "weights": {
+                    "NSEI": 0.0,
+                    "CRSLDX": 0.1948,
+                    "BSESN": 0.0,
+                    "SPY": 0.1635,
+                    "GLD": 0.4515,
+                    "RELIANCE_NS": 0.0,
+                    "TCS_NS": 0.093,
+                    "HDFCBANK_NS": 0.0467,
+                    "INFY_NS": 0.0,
+                    "BHARTIARTL_NS": 0.0506
+                }
+            },
+            "equal_weight": {
+                "return": 0.1585,
+                "volatility": 0.1511,
+                "sharpe": 0.62,
+                "weights": {
+                    "NSEI": 0.1,
+                    "CRSLDX": 0.1,
+                    "BSESN": 0.1,
+                    "SPY": 0.1,
+                    "GLD": 0.1,
+                    "RELIANCE_NS": 0.1,
+                    "TCS_NS": 0.1,
+                    "HDFCBANK_NS": 0.1,
+                    "INFY_NS": 0.1,
+                    "BHARTIARTL_NS": 0.1
+                }
+            }
+        },
+        "Large-Cap Bluechip Fortresses (High-Cap)": {
+            "max_sharpe": {
+                "return": 0.2733,
+                "volatility": 0.1857,
+                "sharpe": 1.12,
+                "weights": {
+                    "RELIANCE_NS": 0.0,
+                    "TCS_NS": 0.0,
+                    "HDFCBANK_NS": 0.0,
+                    "ICICIBANK_NS": 0.0006,
+                    "BHARTIARTL_NS": 0.3111,
+                    "LT_NS": 0.0327,
+                    "ITC_NS": 0.0,
+                    "SUNPHARMA_NS": 0.3316,
+                    "TITAN_NS": 0.3146,
+                    "BAJFINANCE_NS": 0.0094
+                }
+            },
+            "min_volatility": {
+                "return": 0.1795,
+                "volatility": 0.1571,
+                "sharpe": 0.73,
+                "weights": {
+                    "RELIANCE_NS": 0.0252,
+                    "TCS_NS": 0.2407,
+                    "HDFCBANK_NS": 0.1525,
+                    "ICICIBANK_NS": 0.0,
+                    "BHARTIARTL_NS": 0.0924,
+                    "LT_NS": 0.0014,
+                    "ITC_NS": 0.1768,
+                    "SUNPHARMA_NS": 0.2212,
+                    "TITAN_NS": 0.0899,
+                    "BAJFINANCE_NS": 0.0
+                }
+            },
+            "equal_weight": {
+                "return": 0.2097,
+                "volatility": 0.1763,
+                "sharpe": 0.82,
+                "weights": {
+                    "RELIANCE_NS": 0.1,
+                    "TCS_NS": 0.1,
+                    "HDFCBANK_NS": 0.1,
+                    "ICICIBANK_NS": 0.1,
+                    "BHARTIARTL_NS": 0.1,
+                    "LT_NS": 0.1,
+                    "ITC_NS": 0.1,
+                    "SUNPHARMA_NS": 0.1,
+                    "TITAN_NS": 0.1,
+                    "BAJFINANCE_NS": 0.1
+                }
+            }
+        },
+        "Mid-Cap High-Growth Champions (Medium-Cap)": {
+            "max_sharpe": {
+                "return": 0.5074,
+                "volatility": 0.2047,
+                "sharpe": 2.16,
+                "weights": {
+                    "TRENT_NS": 0.0598,
+                    "DIXON_NS": 0.075,
+                    "HAL_NS": 0.0,
+                    "BEL_NS": 0.0897,
+                    "POLYCAB_NS": 0.1729,
+                    "PERSISTENT_NS": 0.2004,
+                    "TATAPOWER_NS": 0.0,
+                    "MAXHEALTH_NS": 0.209,
+                    "CUMMINSIND_NS": 0.1932,
+                    "BHARATFORG_NS": 0.0
+                }
+            },
+            "min_volatility": {
+                "return": 0.4619,
+                "volatility": 0.1982,
+                "sharpe": 2.0,
+                "weights": {
+                    "TRENT_NS": 0.1223,
+                    "DIXON_NS": 0.032,
+                    "HAL_NS": 0.0635,
+                    "BEL_NS": 0.0403,
+                    "POLYCAB_NS": 0.1362,
+                    "PERSISTENT_NS": 0.1356,
+                    "TATAPOWER_NS": 0.0065,
+                    "MAXHEALTH_NS": 0.1606,
+                    "CUMMINSIND_NS": 0.1825,
+                    "BHARATFORG_NS": 0.1205
+                }
+            },
+            "equal_weight": {
+                "return": 0.4522,
+                "volatility": 0.2052,
+                "sharpe": 1.89,
+                "weights": {
+                    "TRENT_NS": 0.1,
+                    "DIXON_NS": 0.1,
+                    "HAL_NS": 0.1,
+                    "BEL_NS": 0.1,
+                    "POLYCAB_NS": 0.1,
+                    "PERSISTENT_NS": 0.1,
+                    "TATAPOWER_NS": 0.1,
+                    "MAXHEALTH_NS": 0.1,
+                    "CUMMINSIND_NS": 0.1,
+                    "BHARATFORG_NS": 0.1
+                }
+            }
+        },
+        "Small-Cap Alpha Disrupters (Small-Cap)": {
+            "max_sharpe": {
+                "return": 0.8528,
+                "volatility": 0.3386,
+                "sharpe": 2.33,
+                "weights": {
+                    "CDSL_NS": 0.0,
+                    "BSE_NS": 0.4314,
+                    "ANGELONE_NS": 0.0,
+                    "KPITTECH_NS": 0.0,
+                    "SUZLON_NS": 0.1731,
+                    "MAZDOCK_NS": 0.1202,
+                    "KAYNES_NS": 0.1836,
+                    "IRFC_NS": 0.0918
+                }
+            },
+            "min_volatility": {
+                "return": 0.4786,
+                "volatility": 0.2679,
+                "sharpe": 1.54,
+                "weights": {
+                    "CDSL_NS": 0.2141,
+                    "BSE_NS": 0.0636,
+                    "ANGELONE_NS": 0.0737,
+                    "KPITTECH_NS": 0.3226,
+                    "SUZLON_NS": 0.0753,
+                    "MAZDOCK_NS": 0.0537,
+                    "KAYNES_NS": 0.1151,
+                    "IRFC_NS": 0.082
+                }
+            },
+            "equal_weight": {
+                "return": 0.594,
+                "volatility": 0.2842,
+                "sharpe": 1.86,
+                "weights": {
+                    "CDSL_NS": 0.125,
+                    "BSE_NS": 0.125,
+                    "ANGELONE_NS": 0.125,
+                    "KPITTECH_NS": 0.125,
+                    "SUZLON_NS": 0.125,
+                    "MAZDOCK_NS": 0.125,
+                    "KAYNES_NS": 0.125,
+                    "IRFC_NS": 0.125
+                }
+            }
+        },
+        "Multi-Cap Balanced Alpha (Large + Mid + Small)": {
+            "max_sharpe": {
+                "return": 0.6883,
+                "volatility": 0.2655,
+                "sharpe": 2.35,
+                "weights": {
+                    "RELIANCE_NS": 0.0,
+                    "HDFCBANK_NS": 0.0,
+                    "TRENT_NS": 0.0498,
+                    "POLYCAB_NS": 0.2652,
+                    "PERSISTENT_NS": 0.2186,
+                    "BSE_NS": 0.2874,
+                    "CDSL_NS": 0.0,
+                    "MAZDOCK_NS": 0.179
+                }
+            },
+            "min_volatility": {
+                "return": 0.2478,
+                "volatility": 0.1652,
+                "sharpe": 1.11,
+                "weights": {
+                    "RELIANCE_NS": 0.2901,
+                    "HDFCBANK_NS": 0.4143,
+                    "TRENT_NS": 0.0629,
+                    "POLYCAB_NS": 0.1148,
+                    "PERSISTENT_NS": 0.0891,
+                    "BSE_NS": 0.0,
+                    "CDSL_NS": 0.0287,
+                    "MAZDOCK_NS": 0.0
+                }
+            },
+            "equal_weight": {
+                "return": 0.4893,
+                "volatility": 0.2101,
+                "sharpe": 2.02,
+                "weights": {
+                    "RELIANCE_NS": 0.125,
+                    "HDFCBANK_NS": 0.125,
+                    "TRENT_NS": 0.125,
+                    "POLYCAB_NS": 0.125,
+                    "PERSISTENT_NS": 0.125,
+                    "BSE_NS": 0.125,
+                    "CDSL_NS": 0.125,
+                    "MAZDOCK_NS": 0.125
+                }
+            }
+        },
+        "Defense, Aerospace & Sovereignty": {
+            "max_sharpe": {
+                "return": 0.5714,
+                "volatility": 0.2976,
+                "sharpe": 1.7,
+                "weights": {
+                    "HAL_NS": 0.2307,
+                    "BEL_NS": 0.3728,
+                    "MAZDOCK_NS": 0.2928,
+                    "BHARATFORG_NS": 0.0,
+                    "CYIENT_NS": 0.1037
+                }
+            },
+            "min_volatility": {
+                "return": 0.3811,
+                "volatility": 0.2386,
+                "sharpe": 1.32,
+                "weights": {
+                    "HAL_NS": 0.2011,
+                    "BEL_NS": 0.1899,
+                    "MAZDOCK_NS": 0.0102,
+                    "BHARATFORG_NS": 0.3278,
+                    "CYIENT_NS": 0.271
+                }
+            },
+            "equal_weight": {
+                "return": 0.478,
+                "volatility": 0.2572,
+                "sharpe": 1.61,
+                "weights": {
+                    "HAL_NS": 0.2,
+                    "BEL_NS": 0.2,
+                    "MAZDOCK_NS": 0.2,
+                    "BHARATFORG_NS": 0.2,
+                    "CYIENT_NS": 0.2
+                }
+            }
+        },
+        "Green Energy, EV & Power Supercycle": {
+            "max_sharpe": {
+                "return": 0.4354,
+                "volatility": 0.2469,
+                "sharpe": 1.5,
+                "weights": {
+                    "TATAPOWER_NS": 0.0,
+                    "NTPC_NS": 0.4913,
+                    "SUZLON_NS": 0.1902,
+                    "KPITTECH_NS": 0.3185,
+                    "SONACOMS_NS": 0.0,
+                    "POWERGRID_NS": 0.0
+                }
+            },
+            "min_volatility": {
+                "return": 0.2777,
+                "volatility": 0.2036,
+                "sharpe": 1.04,
+                "weights": {
+                    "TATAPOWER_NS": 0.0,
+                    "NTPC_NS": 0.3149,
+                    "SUZLON_NS": 0.0304,
+                    "KPITTECH_NS": 0.1456,
+                    "SONACOMS_NS": 0.1539,
+                    "POWERGRID_NS": 0.3552
+                }
+            },
+            "equal_weight": {
+                "return": 0.327,
+                "volatility": 0.2279,
+                "sharpe": 1.15,
+                "weights": {
+                    "TATAPOWER_NS": 0.1667,
+                    "NTPC_NS": 0.1667,
+                    "SUZLON_NS": 0.1667,
+                    "KPITTECH_NS": 0.1667,
+                    "SONACOMS_NS": 0.1667,
+                    "POWERGRID_NS": 0.1667
+                }
+            }
+        },
+        "Consumer Discretionary, Retail & FMCG": {
+            "max_sharpe": {
+                "return": 0.2985,
+                "volatility": 0.204,
+                "sharpe": 1.15,
+                "weights": {
+                    "TRENT_NS": 0.3914,
+                    "TITAN_NS": 0.2331,
+                    "ITC_NS": 0.2891,
+                    "NESTLEIND_NS": 0.0,
+                    "TATACONSUM_NS": 0.0,
+                    "ASIANPAINT_NS": 0.0,
+                    "ETERNAL_NS": 0.0864
+                }
+            },
+            "min_volatility": {
+                "return": 0.1339,
+                "volatility": 0.1384,
+                "sharpe": 0.5,
+                "weights": {
+                    "TRENT_NS": 0.0171,
+                    "TITAN_NS": 0.1121,
+                    "ITC_NS": 0.2864,
+                    "NESTLEIND_NS": 0.319,
+                    "TATACONSUM_NS": 0.0614,
+                    "ASIANPAINT_NS": 0.1974,
+                    "ETERNAL_NS": 0.0065
+                }
+            },
+            "equal_weight": {
+                "return": 0.2055,
+                "volatility": 0.166,
+                "sharpe": 0.85,
+                "weights": {
+                    "TRENT_NS": 0.1429,
+                    "TITAN_NS": 0.1429,
+                    "ITC_NS": 0.1429,
+                    "NESTLEIND_NS": 0.1429,
+                    "TATACONSUM_NS": 0.1429,
+                    "ASIANPAINT_NS": 0.1429,
+                    "ETERNAL_NS": 0.1429
+                }
+            }
+        },
+        "Banking & FinTech Ecosystem (Across Caps)": {
+            "max_sharpe": {
+                "return": 0.602,
+                "volatility": 0.2709,
+                "sharpe": 1.98,
+                "weights": {
+                    "HDFCBANK_NS": 0.0,
+                    "ICICIBANK_NS": 0.2308,
+                    "SBIN_NS": 0.2831,
+                    "KOTAKBANK_NS": 0.0,
+                    "BAJFINANCE_NS": 0.0,
+                    "CDSL_NS": 0.0,
+                    "BSE_NS": 0.3888,
+                    "ANGELONE_NS": 0.0972
+                }
+            },
+            "min_volatility": {
+                "return": 0.254,
+                "volatility": 0.1775,
+                "sharpe": 1.06,
+                "weights": {
+                    "HDFCBANK_NS": 0.3469,
+                    "ICICIBANK_NS": 0.2146,
+                    "SBIN_NS": 0.0599,
+                    "KOTAKBANK_NS": 0.2044,
+                    "BAJFINANCE_NS": 0.055,
+                    "CDSL_NS": 0.0896,
+                    "BSE_NS": 0.0094,
+                    "ANGELONE_NS": 0.0202
+                }
+            },
+            "equal_weight": {
+                "return": 0.4106,
+                "volatility": 0.2083,
+                "sharpe": 1.66,
+                "weights": {
+                    "HDFCBANK_NS": 0.125,
+                    "ICICIBANK_NS": 0.125,
+                    "SBIN_NS": 0.125,
+                    "KOTAKBANK_NS": 0.125,
+                    "BAJFINANCE_NS": 0.125,
+                    "CDSL_NS": 0.125,
+                    "BSE_NS": 0.125,
+                    "ANGELONE_NS": 0.125
+                }
+            }
+        },
+        "Tech & AI Innovation (Across Caps)": {
+            "max_sharpe": {
+                "return": 0.5936,
+                "volatility": 0.2885,
+                "sharpe": 1.83,
+                "weights": {
+                    "TCS_NS": 0.0,
+                    "INFY_NS": 0.0,
+                    "PERSISTENT_NS": 0.4395,
+                    "COFORGE_NS": 0.0,
+                    "DIXON_NS": 0.3996,
+                    "KPITTECH_NS": 0.1609,
+                    "MPHASIS_NS": 0.0
+                }
+            },
+            "min_volatility": {
+                "return": 0.2503,
+                "volatility": 0.2093,
+                "sharpe": 0.89,
+                "weights": {
+                    "TCS_NS": 0.5511,
+                    "INFY_NS": 0.1487,
+                    "PERSISTENT_NS": 0.0352,
+                    "COFORGE_NS": 0.0,
+                    "DIXON_NS": 0.1651,
+                    "KPITTECH_NS": 0.0599,
+                    "MPHASIS_NS": 0.04
+                }
+            },
+            "equal_weight": {
+                "return": 0.3905,
+                "volatility": 0.2437,
+                "sharpe": 1.34,
+                "weights": {
+                    "TCS_NS": 0.1429,
+                    "INFY_NS": 0.1429,
+                    "PERSISTENT_NS": 0.1429,
+                    "COFORGE_NS": 0.1429,
+                    "DIXON_NS": 0.1429,
+                    "KPITTECH_NS": 0.1429,
+                    "MPHASIS_NS": 0.1429
+                }
+            }
+        },
+        "Healthcare & Diagnostics Fortresses": {
+            "max_sharpe": {
+                "return": 0.3912,
+                "volatility": 0.2098,
+                "sharpe": 1.56,
+                "weights": {
+                    "SUNPHARMA_NS": 0.3275,
+                    "DRREDDY_NS": 0.0,
+                    "CIPLA_NS": 0.0,
+                    "APOLLOHOSP_NS": 0.3181,
+                    "MAXHEALTH_NS": 0.3545
+                }
+            },
+            "min_volatility": {
+                "return": 0.2458,
+                "volatility": 0.1647,
+                "sharpe": 1.1,
+                "weights": {
+                    "SUNPHARMA_NS": 0.3101,
+                    "DRREDDY_NS": 0.2763,
+                    "CIPLA_NS": 0.1609,
+                    "APOLLOHOSP_NS": 0.175,
+                    "MAXHEALTH_NS": 0.0777
+                }
+            },
+            "equal_weight": {
+                "return": 0.288,
+                "volatility": 0.1721,
+                "sharpe": 1.3,
+                "weights": {
+                    "SUNPHARMA_NS": 0.2,
+                    "DRREDDY_NS": 0.2,
+                    "CIPLA_NS": 0.2,
+                    "APOLLOHOSP_NS": 0.2,
+                    "MAXHEALTH_NS": 0.2
+                }
+            }
+        },
+        "Infrastructure, Railways & Capital Goods": {
+            "max_sharpe": {
+                "return": 0.418,
+                "volatility": 0.2644,
+                "sharpe": 1.34,
+                "weights": {
+                    "LT_NS": 0.26,
+                    "IRFC_NS": 0.1211,
+                    "RVNL_NS": 0.2043,
+                    "HUDCO_NS": 0.1914,
+                    "COALINDIA_NS": 0.1058,
+                    "ONGC_NS": 0.1175
+                }
+            },
+            "min_volatility": {
+                "return": 0.2902,
+                "volatility": 0.2081,
+                "sharpe": 1.08,
+                "weights": {
+                    "LT_NS": 0.5459,
+                    "IRFC_NS": 0.0771,
+                    "RVNL_NS": 0.0,
+                    "HUDCO_NS": 0.0,
+                    "COALINDIA_NS": 0.1958,
+                    "ONGC_NS": 0.1812
+                }
+            },
+            "equal_weight": {
+                "return": 0.412,
+                "volatility": 0.262,
+                "sharpe": 1.32,
+                "weights": {
+                    "LT_NS": 0.1667,
+                    "IRFC_NS": 0.1667,
+                    "RVNL_NS": 0.1667,
+                    "HUDCO_NS": 0.1667,
+                    "COALINDIA_NS": 0.1667,
+                    "ONGC_NS": 0.1667
+                }
+            }
+        },
+        "Core Capstone (Original 4)": {
+            "max_sharpe": {
+                "return": 0.1833,
+                "volatility": 0.2095,
+                "sharpe": 0.56,
+                "weights": {
+                    "HDFCBANK_NS": 0.1355,
+                    "INFY_NS": 0.4828,
+                    "RELIANCE_NS": 0.3817,
+                    "TCS_NS": 0.0
+                }
+            },
+            "min_volatility": {
+                "return": 0.1376,
+                "volatility": 0.1865,
+                "sharpe": 0.39,
+                "weights": {
+                    "HDFCBANK_NS": 0.3516,
+                    "INFY_NS": 0.0781,
+                    "RELIANCE_NS": 0.1697,
+                    "TCS_NS": 0.4006
+                }
+            },
+            "equal_weight": {
+                "return": 0.1557,
+                "volatility": 0.1908,
+                "sharpe": 0.48,
+                "weights": {
+                    "HDFCBANK_NS": 0.25,
+                    "INFY_NS": 0.25,
+                    "RELIANCE_NS": 0.25,
+                    "TCS_NS": 0.25
+                }
+            }
+        },
+        "Global Macro All-Weather (India + US + Gold)": {
+            "max_sharpe": {
+                "return": 0.1702,
+                "volatility": 0.1184,
+                "sharpe": 0.89,
+                "weights": {
+                    "BSESN": 0.0,
+                    "CRSLDX": 0.3104,
+                    "SPY": 0.2483,
+                    "GLD": 0.4413
+                }
+            },
+            "min_volatility": {
+                "return": 0.1661,
+                "volatility": 0.1175,
+                "sharpe": 0.86,
+                "weights": {
+                    "BSESN": 0.0943,
+                    "CRSLDX": 0.2657,
+                    "SPY": 0.1761,
+                    "GLD": 0.464
+                }
+            },
+            "equal_weight": {
+                "return": 0.1629,
+                "volatility": 0.1263,
+                "sharpe": 0.78,
+                "weights": {
+                    "BSESN": 0.25,
+                    "CRSLDX": 0.25,
+                    "SPY": 0.25,
+                    "GLD": 0.25
+                }
+            }
+        }
+    },
+    "risk_free_rate": 0.065
+}
